@@ -9,7 +9,7 @@
             "type": "debugpy",
             "request": "launch",
             "cwd": "${workspaceFolder}",
-            "program": "tap_polarsh",
+            "program": "src/tap_polarsh",
             "justMyCode": false,
             "args": [
 		        "--config",

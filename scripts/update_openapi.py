@@ -20,7 +20,7 @@ if TYPE_CHECKING:
     from http.client import HTTPResponse
 
 OPENAPI_URL = "https://api.polar.sh/openapi.json"
-PATH = "tap_polarsh/openapi/openapi.json"
+PATH = "src/tap_polarsh/openapi/openapi.json"
 
 logging.basicConfig(format="%(levelname)s - %(message)s", level=logging.INFO)
 logger = logging.getLogger()
