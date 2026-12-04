@@ -3,110 +3,33 @@ name: Test tap-polarsh
 on:
   push:
     branches: [main]
-    paths:
-    - tap_polarsh/**
-    - tests/**
-    - pyproject.toml
-    - uv.lock
-    - .github/workflows/test.yaml
   pull_request:
-    paths:
-    - tap_polarsh/**
-    - tests/**
-    - pyproject.toml
-    - uv.lock
-    - .github/workflows/test.yaml
-  workflow_dispatch:
+  merge_group:
   schedule:
-  # Run weekly on Monday at 12:00 PM UTC
   - cron: "0 12 * * 1"
-
-permissions:
-  contents: read
+  workflow_dispatch:
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
 
-env:
-  FORCE_COLOR: "1"
-  # renovate: datasource=pypi depName=uv
-  UV_VERSION: 0.12.1
-  # renovate: datasource=pypi depName=tox
-  TOX_VERSION: 4.58.0
-  # renovate: datasource=pypi depName=tox-uv
-  TOX_UV_VERSION: 1.36.0
+permissions: {}
 
 jobs:
-  build-package:
-    name: Build & verify package
-    runs-on: ubuntu-24.04
-    outputs:
-      supported-python-versions: ${{ steps.baipp.outputs.supported_python_classifiers_json_array }}
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          fetch-depth: 0
-          persist-credentials: false
-      - uses: hynek/build-and-inspect-python-package@2abe76da66d0a6a4a227101f9348ee855797cfa5 # v3.0.1
-        id: baipp
-
-  test:
-    name: Test
-    runs-on: ubuntu-24.04
-    needs: build-package
+  ci:
+    uses: reservoir-data/actions/.github/workflows/test-python.yml@v0.0.1a2
     permissions:
-      checks: write # Required by mikepenz/action-junit-report
-      pull-requests: write # Required by mikepenz/action-junit-report for writing a comment in the PR
-    strategy:
-      fail-fast: true
-      max-parallel: 1
-      matrix:
-        python-version: ${{ fromJson(needs.build-package.outputs.supported-python-versions) }}
-
-    steps:
-    - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      with:
-        persist-credentials: false
-    - uses: astral-sh/setup-uv@c771a70e6277c0a99b617c7a806ffedaca235ff9 # v9.0.0
-      with:
-        python-version: ${{ matrix.python-version }}
-        version: ${{ env.UV_VERSION }}
-    - name: Run tests
-      env:
-        TAP_POLARSH_TOKEN: ${{ secrets.TAP_POLARSH_TOKEN }}
-        TAP_POLARSH_START_DATE: ${{ secrets.TAP_POLARSH_START_DATE }}
-        MATRIX_PYTHON_VERSION: ${{ matrix.python-version }}
-      run: >
-        uvx
-        --with tox-uv=="${TOX_UV_VERSION}"
-        --with tox=="${TOX_VERSION}"
-        tox -e "${MATRIX_PYTHON_VERSION}" -- --junit-xml=junit.xml
-    - uses: mikepenz/action-junit-report@d9f48fc87bc235f7e214acf696ca5abc0a986f16 # v6.4.2
-      if: ${{ matrix.python-version == '3.15' && success() || failure() }} #  always run even if the previous step fails
-      with:
-        annotate_only: true
-        comment: true
-        detailed_summary: true
-        include_passed: true
-        report_paths: junit.xml
-
-  static:
-    runs-on: ubuntu-24.04
-    name: Static Analysis
-    steps:
-    - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      with:
-        persist-credentials: false
-    - uses: astral-sh/setup-uv@c771a70e6277c0a99b617c7a806ffedaca235ff9 # v9.0.0
-      with:
-        version: ${{ env.UV_VERSION }}
-    - name: Install tools
-      run: >
-          uv tool install
-          --managed-python
-          --with tox-uv=="${TOX_UV_VERSION}"
-          --with tox=="${TOX_VERSION}"
-          tox
-    - name: Static Analysis
-      run: tox -m check
+      contents: read
+      pull-requests: read
+    with:
+      lint-args: -m check
+      runtime-paths: |
+        tap_polarsh/**
+        tests/**
+        pyproject.toml
+        uv.lock
+        .github/workflows/**
+    secrets:
+      test-env: |
+        TAP_POLARSH_TOKEN=${{ secrets.TAP_POLARSH_TOKEN }}
+        TAP_POLARSH_START_DATE=${{ secrets.TAP_POLARSH_START_DATE }}
