@@ -258,6 +258,15 @@
     {
       "breadcrumb": [
         "properties",
+        "units"
+      ],
+      "metadata": {
+        "inclusion": "available"
+      }
+    },
+    {
+      "breadcrumb": [
+        "properties",
         "customer_cancellation_reason"
       ],
       "metadata": {
@@ -481,6 +490,17 @@
         "properties",
         "customer",
         "properties",
+        "first_user_event_at"
+      ],
+      "metadata": {
+        "inclusion": "available"
+      }
+    },
+    {
+      "breadcrumb": [
+        "properties",
+        "customer",
+        "properties",
         "avatar_url"
       ],
       "metadata": {
@@ -677,6 +697,17 @@
         "properties",
         "product",
         "properties",
+        "is_deletable"
+      ],
+      "metadata": {
+        "inclusion": "available"
+      }
+    },
+    {
+      "breadcrumb": [
+        "properties",
+        "product",
+        "properties",
         "prices"
       ],
       "metadata": {
@@ -786,6 +817,9 @@
       "canceled_at": {
         "anyOf": [
           {
+            "examples": [
+              "2026-01-01T00:00:00.000000Z"
+            ],
             "format": "date-time",
             "type": "string"
           },
@@ -828,6 +862,9 @@
       "current_meter_period_end": {
         "anyOf": [
           {
+            "examples": [
+              "2026-01-01T00:00:00.000000Z"
+            ],
             "format": "date-time",
             "type": "string"
           },
@@ -841,6 +878,9 @@
       "current_meter_period_start": {
         "anyOf": [
           {
+            "examples": [
+              "2026-01-01T00:00:00.000000Z"
+            ],
             "format": "date-time",
             "type": "string"
           },
@@ -882,6 +922,9 @@
               "type": "boolean"
             },
             {
+              "examples": [
+                "2026-01-01T00:00:00.000000Z"
+              ],
               "format": "date-time",
               "type": "string"
             },
@@ -935,257 +978,6 @@
                     "type": [
                       "string",
                       "null"
-                    ],
-                    "x-speakeasy-enums": [
-                      "AD",
-                      "AE",
-                      "AF",
-                      "AG",
-                      "AI",
-                      "AL",
-                      "AM",
-                      "AO",
-                      "AQ",
-                      "AR",
-                      "AS",
-                      "AT",
-                      "AU",
-                      "AW",
-                      "AX",
-                      "AZ",
-                      "BA",
-                      "BB",
-                      "BD",
-                      "BE",
-                      "BF",
-                      "BG",
-                      "BH",
-                      "BI",
-                      "BJ",
-                      "BL",
-                      "BM",
-                      "BN",
-                      "BO",
-                      "BQ",
-                      "BR",
-                      "BS",
-                      "BT",
-                      "BV",
-                      "BW",
-                      "BY",
-                      "BZ",
-                      "CA",
-                      "CC",
-                      "CD",
-                      "CF",
-                      "CG",
-                      "CH",
-                      "CI",
-                      "CK",
-                      "CL",
-                      "CM",
-                      "CN",
-                      "CO",
-                      "CR",
-                      "CU",
-                      "CV",
-                      "CW",
-                      "CX",
-                      "CY",
-                      "CZ",
-                      "DE",
-                      "DJ",
-                      "DK",
-                      "DM",
-                      "DO",
-                      "DZ",
-                      "EC",
-                      "EE",
-                      "EG",
-                      "EH",
-                      "ER",
-                      "ES",
-                      "ET",
-                      "FI",
-                      "FJ",
-                      "FK",
-                      "FM",
-                      "FO",
-                      "FR",
-                      "GA",
-                      "GB",
-                      "GD",
-                      "GE",
-                      "GF",
-                      "GG",
-                      "GH",
-                      "GI",
-                      "GL",
-                      "GM",
-                      "GN",
-                      "GP",
-                      "GQ",
-                      "GR",
-                      "GS",
-                      "GT",
-                      "GU",
-                      "GW",
-                      "GY",
-                      "HK",
-                      "HM",
-                      "HN",
-                      "HR",
-                      "HT",
-                      "HU",
-                      "ID",
-                      "IE",
-                      "IL",
-                      "IM",
-                      "IN",
-                      "IO",
-                      "IQ",
-                      "IR",
-                      "IS",
-                      "IT",
-                      "JE",
-                      "JM",
-                      "JO",
-                      "JP",
-                      "KE",
-                      "KG",
-                      "KH",
-                      "KI",
-                      "KM",
-                      "KN",
-                      "KP",
-                      "KR",
-                      "KW",
-                      "KY",
-                      "KZ",
-                      "LA",
-                      "LB",
-                      "LC",
-                      "LI",
-                      "LK",
-                      "LR",
-                      "LS",
-                      "LT",
-                      "LU",
-                      "LV",
-                      "LY",
-                      "MA",
-                      "MC",
-                      "MD",
-                      "ME",
-                      "MF",
-                      "MG",
-                      "MH",
-                      "MK",
-                      "ML",
-                      "MM",
-                      "MN",
-                      "MO",
-                      "MP",
-                      "MQ",
-                      "MR",
-                      "MS",
-                      "MT",
-                      "MU",
-                      "MV",
-                      "MW",
-                      "MX",
-                      "MY",
-                      "MZ",
-                      "NA",
-                      "NC",
-                      "NE",
-                      "NF",
-                      "NG",
-                      "NI",
-                      "NL",
-                      "NO",
-                      "NP",
-                      "NR",
-                      "NU",
-                      "NZ",
-                      "OM",
-                      "PA",
-                      "PE",
-                      "PF",
-                      "PG",
-                      "PH",
-                      "PK",
-                      "PL",
-                      "PM",
-                      "PN",
-                      "PR",
-                      "PS",
-                      "PT",
-                      "PW",
-                      "PY",
-                      "QA",
-                      "RE",
-                      "RO",
-                      "RS",
-                      "RU",
-                      "RW",
-                      "SA",
-                      "SB",
-                      "SC",
-                      "SD",
-                      "SE",
-                      "SG",
-                      "SH",
-                      "SI",
-                      "SJ",
-                      "SK",
-                      "SL",
-                      "SM",
-                      "SN",
-                      "SO",
-                      "SR",
-                      "SS",
-                      "ST",
-                      "SV",
-                      "SX",
-                      "SY",
-                      "SZ",
-                      "TC",
-                      "TD",
-                      "TF",
-                      "TG",
-                      "TH",
-                      "TJ",
-                      "TK",
-                      "TL",
-                      "TM",
-                      "TN",
-                      "TO",
-                      "TR",
-                      "TT",
-                      "TV",
-                      "TW",
-                      "TZ",
-                      "UA",
-                      "UG",
-                      "UM",
-                      "US",
-                      "UY",
-                      "UZ",
-                      "VA",
-                      "VC",
-                      "VE",
-                      "VG",
-                      "VI",
-                      "VN",
-                      "VU",
-                      "WF",
-                      "WS",
-                      "YE",
-                      "YT",
-                      "ZA",
-                      "ZM",
-                      "ZW"
                     ]
                   },
                   "line1": {
@@ -1284,6 +1076,9 @@
           "deleted_at": {
             "anyOf": [
               {
+                "examples": [
+                  "2026-01-01T00:00:00.000000Z"
+                ],
                 "format": "date-time",
                 "type": "string"
               },
@@ -1325,6 +1120,22 @@
             ],
             "description": "The ID of the customer in your system. This must be unique within the organization. Once set, it can't be updated.",
             "title": "External Id"
+          },
+          "first_user_event_at": {
+            "anyOf": [
+              {
+                "examples": [
+                  "2026-01-01T00:00:00.000000Z"
+                ],
+                "format": "date-time",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Timestamp of the first event ingested for this customer. Can predate `created_at`, and is null if no event was ever ingested.",
+            "title": "First User Event At"
           },
           "id": {
             "description": "The ID of the customer.",
@@ -1371,6 +1182,9 @@
           "modified_at": {
             "anyOf": [
               {
+                "examples": [
+                  "2026-01-01T00:00:00.000000Z"
+                ],
                 "format": "date-time",
                 "type": "string"
               },
@@ -1535,6 +1349,7 @@
           "tax_id",
           "organization_id",
           "deleted_at",
+          "first_user_event_at",
           "avatar_url"
         ],
         "title": "SubscriptionCustomer",
@@ -1622,6 +1437,9 @@
                   },
                   "created_at": {
                     "description": "Creation timestamp of the object.",
+                    "examples": [
+                      "2026-01-01T00:00:00.000000Z"
+                    ],
                     "format": "date-time",
                     "title": "Created At",
                     "type": [
@@ -1650,6 +1468,9 @@
                   "ends_at": {
                     "anyOf": [
                       {
+                        "examples": [
+                          "2026-01-01T00:00:00.000000Z"
+                        ],
                         "format": "date-time",
                         "type": "string"
                       },
@@ -1681,6 +1502,18 @@
                     "description": "Maximum number of times the discount can be redeemed.",
                     "title": "Max Redemptions"
                   },
+                  "max_redemptions_per_customer": {
+                    "anyOf": [
+                      {
+                        "type": "integer"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ],
+                    "description": "Maximum number of times the discount can be redeemed by a single customer.",
+                    "title": "Max Redemptions Per Customer"
+                  },
                   "metadata": {
                     "additionalProperties": {
                       "anyOf": [
@@ -1706,6 +1539,9 @@
                   "modified_at": {
                     "anyOf": [
                       {
+                        "examples": [
+                          "2026-01-01T00:00:00.000000Z"
+                        ],
                         "format": "date-time",
                         "type": "string"
                       },
@@ -1747,6 +1583,9 @@
                   "starts_at": {
                     "anyOf": [
                       {
+                        "examples": [
+                          "2026-01-01T00:00:00.000000Z"
+                        ],
                         "format": "date-time",
                         "type": "string"
                       },
@@ -1780,6 +1619,7 @@
                   "starts_at",
                   "ends_at",
                   "max_redemptions",
+                  "max_redemptions_per_customer",
                   "redemptions_count",
                   "organization_id"
                 ],
@@ -1833,6 +1673,9 @@
                   },
                   "created_at": {
                     "description": "Creation timestamp of the object.",
+                    "examples": [
+                      "2026-01-01T00:00:00.000000Z"
+                    ],
                     "format": "date-time",
                     "title": "Created At",
                     "type": [
@@ -1868,6 +1711,9 @@
                   "ends_at": {
                     "anyOf": [
                       {
+                        "examples": [
+                          "2026-01-01T00:00:00.000000Z"
+                        ],
                         "format": "date-time",
                         "type": "string"
                       },
@@ -1899,6 +1745,18 @@
                     "description": "Maximum number of times the discount can be redeemed.",
                     "title": "Max Redemptions"
                   },
+                  "max_redemptions_per_customer": {
+                    "anyOf": [
+                      {
+                        "type": "integer"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ],
+                    "description": "Maximum number of times the discount can be redeemed by a single customer.",
+                    "title": "Max Redemptions Per Customer"
+                  },
                   "metadata": {
                     "additionalProperties": {
                       "anyOf": [
@@ -1924,6 +1782,9 @@
                   "modified_at": {
                     "anyOf": [
                       {
+                        "examples": [
+                          "2026-01-01T00:00:00.000000Z"
+                        ],
                         "format": "date-time",
                         "type": "string"
                       },
@@ -1965,6 +1826,9 @@
                   "starts_at": {
                     "anyOf": [
                       {
+                        "examples": [
+                          "2026-01-01T00:00:00.000000Z"
+                        ],
                         "format": "date-time",
                         "type": "string"
                       },
@@ -1999,6 +1863,7 @@
                   "starts_at",
                   "ends_at",
                   "max_redemptions",
+                  "max_redemptions_per_customer",
                   "redemptions_count",
                   "organization_id"
                 ],
@@ -2035,6 +1900,9 @@
                   },
                   "created_at": {
                     "description": "Creation timestamp of the object.",
+                    "examples": [
+                      "2026-01-01T00:00:00.000000Z"
+                    ],
                     "format": "date-time",
                     "title": "Created At",
                     "type": [
@@ -2052,6 +1920,9 @@
                   "ends_at": {
                     "anyOf": [
                       {
+                        "examples": [
+                          "2026-01-01T00:00:00.000000Z"
+                        ],
                         "format": "date-time",
                         "type": "string"
                       },
@@ -2083,6 +1954,18 @@
                     "description": "Maximum number of times the discount can be redeemed.",
                     "title": "Max Redemptions"
                   },
+                  "max_redemptions_per_customer": {
+                    "anyOf": [
+                      {
+                        "type": "integer"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ],
+                    "description": "Maximum number of times the discount can be redeemed by a single customer.",
+                    "title": "Max Redemptions Per Customer"
+                  },
                   "metadata": {
                     "additionalProperties": {
                       "anyOf": [
@@ -2108,6 +1991,9 @@
                   "modified_at": {
                     "anyOf": [
                       {
+                        "examples": [
+                          "2026-01-01T00:00:00.000000Z"
+                        ],
                         "format": "date-time",
                         "type": "string"
                       },
@@ -2149,6 +2035,9 @@
                   "starts_at": {
                     "anyOf": [
                       {
+                        "examples": [
+                          "2026-01-01T00:00:00.000000Z"
+                        ],
                         "format": "date-time",
                         "type": "string"
                       },
@@ -2180,6 +2069,7 @@
                   "starts_at",
                   "ends_at",
                   "max_redemptions",
+                  "max_redemptions_per_customer",
                   "redemptions_count",
                   "organization_id"
                 ],
@@ -2216,6 +2106,9 @@
                   },
                   "created_at": {
                     "description": "Creation timestamp of the object.",
+                    "examples": [
+                      "2026-01-01T00:00:00.000000Z"
+                    ],
                     "format": "date-time",
                     "title": "Created At",
                     "type": [
@@ -2240,6 +2133,9 @@
                   "ends_at": {
                     "anyOf": [
                       {
+                        "examples": [
+                          "2026-01-01T00:00:00.000000Z"
+                        ],
                         "format": "date-time",
                         "type": "string"
                       },
@@ -2271,6 +2167,18 @@
                     "description": "Maximum number of times the discount can be redeemed.",
                     "title": "Max Redemptions"
                   },
+                  "max_redemptions_per_customer": {
+                    "anyOf": [
+                      {
+                        "type": "integer"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ],
+                    "description": "Maximum number of times the discount can be redeemed by a single customer.",
+                    "title": "Max Redemptions Per Customer"
+                  },
                   "metadata": {
                     "additionalProperties": {
                       "anyOf": [
@@ -2296,6 +2204,9 @@
                   "modified_at": {
                     "anyOf": [
                       {
+                        "examples": [
+                          "2026-01-01T00:00:00.000000Z"
+                        ],
                         "format": "date-time",
                         "type": "string"
                       },
@@ -2337,6 +2248,9 @@
                   "starts_at": {
                     "anyOf": [
                       {
+                        "examples": [
+                          "2026-01-01T00:00:00.000000Z"
+                        ],
                         "format": "date-time",
                         "type": "string"
                       },
@@ -2369,6 +2283,7 @@
                   "starts_at",
                   "ends_at",
                   "max_redemptions",
+                  "max_redemptions_per_customer",
                   "redemptions_count",
                   "organization_id"
                 ],
@@ -2403,6 +2318,9 @@
       "ended_at": {
         "anyOf": [
           {
+            "examples": [
+              "2026-01-01T00:00:00.000000Z"
+            ],
             "format": "date-time",
             "type": "string"
           },
@@ -2416,6 +2334,9 @@
       "ends_at": {
         "anyOf": [
           {
+            "examples": [
+              "2026-01-01T00:00:00.000000Z"
+            ],
             "format": "date-time",
             "type": "string"
           },
@@ -2586,6 +2507,9 @@
                 "archived_at": {
                   "anyOf": [
                     {
+                      "examples": [
+                        "2026-01-01T00:00:00.000000Z"
+                      ],
                       "format": "date-time",
                       "type": "string"
                     },
@@ -2741,6 +2665,9 @@
                 "modified_at": {
                   "anyOf": [
                     {
+                      "examples": [
+                        "2026-01-01T00:00:00.000000Z"
+                      ],
                       "format": "date-time",
                       "type": "string"
                     },
@@ -2806,6 +2733,9 @@
             "modified_at": {
               "anyOf": [
                 {
+                  "examples": [
+                    "2026-01-01T00:00:00.000000Z"
+                  ],
                   "format": "date-time",
                   "type": "string"
                 },
@@ -2842,6 +2772,9 @@
       "modified_at": {
         "anyOf": [
           {
+            "examples": [
+              "2026-01-01T00:00:00.000000Z"
+            ],
             "format": "date-time",
             "type": "string"
           },
@@ -2855,6 +2788,9 @@
       "past_due_at": {
         "anyOf": [
           {
+            "examples": [
+              "2026-01-01T00:00:00.000000Z"
+            ],
             "format": "date-time",
             "type": "string"
           },
@@ -2876,6 +2812,9 @@
       "paused_at": {
         "anyOf": [
           {
+            "examples": [
+              "2026-01-01T00:00:00.000000Z"
+            ],
             "format": "date-time",
             "type": "string"
           },
@@ -2893,6 +2832,9 @@
             "properties": {
               "applies_at": {
                 "description": "The date and time when the subscription update will be applied.",
+                "examples": [
+                  "2026-01-01T00:00:00.000000Z"
+                ],
                 "format": "date-time",
                 "title": "Applies At",
                 "type": [
@@ -2902,6 +2844,9 @@
               },
               "created_at": {
                 "description": "Creation timestamp of the object.",
+                "examples": [
+                  "2026-01-01T00:00:00.000000Z"
+                ],
                 "format": "date-time",
                 "title": "Created At",
                 "type": [
@@ -2921,6 +2866,9 @@
               "modified_at": {
                 "anyOf": [
                   {
+                    "examples": [
+                      "2026-01-01T00:00:00.000000Z"
+                    ],
                     "format": "date-time",
                     "type": "string"
                   },
@@ -2955,6 +2903,18 @@
                 ],
                 "description": "Number of seats to apply to the subscription. If `null`, the number of seats won't be changed.",
                 "title": "Seats"
+              },
+              "units": {
+                "anyOf": [
+                  {
+                    "type": "integer"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "description": "Number of units to apply to the subscription. If `null`, the number of units won't be changed.",
+                "title": "Units"
               }
             },
             "required": [
@@ -2963,7 +2923,8 @@
               "id",
               "applies_at",
               "product_id",
-              "seats"
+              "seats",
+              "units"
             ],
             "title": "PendingSubscriptionUpdate",
             "type": [
@@ -3003,6 +2964,9 @@
                     },
                     "created_at": {
                       "description": "Creation timestamp of the object.",
+                      "examples": [
+                        "2026-01-01T00:00:00.000000Z"
+                      ],
                       "format": "date-time",
                       "title": "Created At",
                       "type": [
@@ -3039,6 +3003,9 @@
                     "modified_at": {
                       "anyOf": [
                         {
+                          "examples": [
+                            "2026-01-01T00:00:00.000000Z"
+                          ],
                           "format": "date-time",
                           "type": "string"
                         },
@@ -3146,6 +3113,9 @@
                     },
                     "created_at": {
                       "description": "Creation timestamp of the object.",
+                      "examples": [
+                        "2026-01-01T00:00:00.000000Z"
+                      ],
                       "format": "date-time",
                       "title": "Created At",
                       "type": [
@@ -3202,6 +3172,9 @@
                     "modified_at": {
                       "anyOf": [
                         {
+                          "examples": [
+                            "2026-01-01T00:00:00.000000Z"
+                          ],
                           "format": "date-time",
                           "type": "string"
                         },
@@ -3309,8 +3282,10 @@
                 "mapping": {
                   "custom": "#/components/schemas/ProductPriceCustom",
                   "fixed": "#/components/schemas/ProductPriceFixed",
+                  "metered_tiers": "#/components/schemas/ProductPriceMeteredTiers",
                   "metered_unit": "#/components/schemas/ProductPriceMeteredUnit",
-                  "seat_based": "#/components/schemas/ProductPriceSeatBased"
+                  "seat_based": "#/components/schemas/ProductPriceSeatBased",
+                  "unit_based": "#/components/schemas/ProductPriceUnitBased"
                 },
                 "propertyName": "amount_type"
               },
@@ -3328,6 +3303,9 @@
                     },
                     "created_at": {
                       "description": "Creation timestamp of the object.",
+                      "examples": [
+                        "2026-01-01T00:00:00.000000Z"
+                      ],
                       "format": "date-time",
                       "title": "Created At",
                       "type": [
@@ -3355,6 +3333,9 @@
                     "modified_at": {
                       "anyOf": [
                         {
+                          "examples": [
+                            "2026-01-01T00:00:00.000000Z"
+                          ],
                           "format": "date-time",
                           "type": "string"
                         },
@@ -3442,6 +3423,9 @@
                     },
                     "created_at": {
                       "description": "Creation timestamp of the object.",
+                      "examples": [
+                        "2026-01-01T00:00:00.000000Z"
+                      ],
                       "format": "date-time",
                       "title": "Created At",
                       "type": [
@@ -3489,6 +3473,9 @@
                     "modified_at": {
                       "anyOf": [
                         {
+                          "examples": [
+                            "2026-01-01T00:00:00.000000Z"
+                          ],
                           "format": "date-time",
                           "type": "string"
                         },
@@ -3582,6 +3569,9 @@
                     },
                     "created_at": {
                       "description": "Creation timestamp of the object.",
+                      "examples": [
+                        "2026-01-01T00:00:00.000000Z"
+                      ],
                       "format": "date-time",
                       "title": "Created At",
                       "type": [
@@ -3609,6 +3599,9 @@
                     "modified_at": {
                       "anyOf": [
                         {
+                          "examples": [
+                            "2026-01-01T00:00:00.000000Z"
+                          ],
                           "format": "date-time",
                           "type": "string"
                         },
@@ -3699,6 +3692,7 @@
                               },
                               "price_per_seat": {
                                 "description": "Price per seat in cents for this tier",
+                                "maximum": 9.223372036854776e+18,
                                 "minimum": 0.0,
                                 "title": "Price Per Seat",
                                 "type": [
@@ -3776,6 +3770,237 @@
                   ]
                 },
                 {
+                  "description": "A unit-based price for a product: the buyer picks a quantity of units,\npays for it up-front. On subscriptions, quantity changes are prorated.",
+                  "properties": {
+                    "amount_type": {
+                      "const": "unit_based",
+                      "title": "Amount Type",
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    },
+                    "created_at": {
+                      "description": "Creation timestamp of the object.",
+                      "examples": [
+                        "2026-01-01T00:00:00.000000Z"
+                      ],
+                      "format": "date-time",
+                      "title": "Created At",
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    },
+                    "id": {
+                      "description": "The ID of the price.",
+                      "format": "uuid4",
+                      "title": "Id",
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    },
+                    "is_archived": {
+                      "description": "Whether the price is archived and no longer available.",
+                      "title": "Is Archived",
+                      "type": [
+                        "boolean",
+                        "null"
+                      ]
+                    },
+                    "maximum_units": {
+                      "anyOf": [
+                        {
+                          "type": "integer"
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ],
+                      "description": "The maximum purchasable quantity, from the last tier's bound. `null` for unlimited.",
+                      "readOnly": true,
+                      "title": "Maximum Units"
+                    },
+                    "minimum_units": {
+                      "anyOf": [
+                        {
+                          "type": "integer"
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ],
+                      "description": "The minimum purchasable quantity (inclusive).",
+                      "title": "Minimum Units"
+                    },
+                    "modified_at": {
+                      "anyOf": [
+                        {
+                          "examples": [
+                            "2026-01-01T00:00:00.000000Z"
+                          ],
+                          "format": "date-time",
+                          "type": "string"
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ],
+                      "description": "Last modification timestamp of the object.",
+                      "title": "Modified At"
+                    },
+                    "price_currency": {
+                      "description": "The currency in which the customer will be charged.",
+                      "title": "Price Currency",
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    },
+                    "product_id": {
+                      "description": "The ID of the product owning the price.",
+                      "format": "uuid4",
+                      "title": "Product Id",
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    },
+                    "source": {
+                      "description": "The source of the price . `catalog` is a predefined price, while `ad_hoc` is a price created dynamically on a Checkout session.",
+                      "title": "ProductPriceSource",
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    },
+                    "tax_behavior": {
+                      "anyOf": [
+                        {
+                          "title": "TaxBehaviorOption",
+                          "type": "string"
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ],
+                      "description": "The tax behavior of the price. If null, it defaults to the organization's default tax behavior."
+                    },
+                    "tiers": {
+                      "description": "The structure of the shared tiers JSONB column, used by every tiered\nprice type. Purchasable quantity bounds live in the `minimum_units` and\n`maximum_units` columns, not here.",
+                      "properties": {
+                        "tiers": {
+                          "items": {
+                            "description": "A per-unit rate up to and including `bound`.\n\nEach tier starts where the previous one ended. The first starts at\nzero. `bound` is None on the last tier if it's unbounded. Rates are\nin cents and may be fractional.\n\nRates carry no precision bound: this schema reads stored rows, and a\nbound tightened later would stop them loading. `TierInput` holds the\nrules new rates must meet.",
+                            "properties": {
+                              "bound": {
+                                "anyOf": [
+                                  {
+                                    "exclusiveMinimum": 0.0,
+                                    "type": "integer"
+                                  },
+                                  {
+                                    "type": "null"
+                                  }
+                                ],
+                                "title": "Bound"
+                              },
+                              "unit_amount": {
+                                "title": "Unit Amount",
+                                "type": [
+                                  "string",
+                                  "null"
+                                ]
+                              }
+                            },
+                            "required": [
+                              "unit_amount"
+                            ],
+                            "title": "Tier",
+                            "type": [
+                              "object",
+                              "null"
+                            ]
+                          },
+                          "minItems": 1,
+                          "title": "Tiers",
+                          "type": [
+                            "array",
+                            "null"
+                          ]
+                        },
+                        "type": {
+                          "title": "TierType",
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        }
+                      },
+                      "required": [
+                        "type",
+                        "tiers"
+                      ],
+                      "title": "Tiers",
+                      "type": [
+                        "object",
+                        "null"
+                      ]
+                    },
+                    "unit_label": {
+                      "anyOf": [
+                        {
+                          "additionalProperties": {
+                            "additionalProperties": {
+                              "type": "string"
+                            },
+                            "type": "object"
+                          },
+                          "examples": [
+                            {
+                              "en": {
+                                "=1": "seat",
+                                "other": "seats"
+                              }
+                            }
+                          ],
+                          "minLength": 1,
+                          "type": [
+                            "object",
+                            "null"
+                          ]
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ],
+                      "description": "Per-locale unit nouns shown at checkout and on invoices. `null` defaults to \"unit\"/\"units\".",
+                      "title": "Unit Label"
+                    }
+                  },
+                  "required": [
+                    "created_at",
+                    "modified_at",
+                    "id",
+                    "source",
+                    "amount_type",
+                    "price_currency",
+                    "tax_behavior",
+                    "is_archived",
+                    "product_id",
+                    "tiers",
+                    "minimum_units",
+                    "unit_label",
+                    "maximum_units"
+                  ],
+                  "title": "ProductPriceUnitBased",
+                  "type": [
+                    "object",
+                    "null"
+                  ]
+                },
+                {
                   "description": "A metered, usage-based, price for a product, with a fixed unit price.",
                   "properties": {
                     "amount_type": {
@@ -3800,6 +4025,9 @@
                     },
                     "created_at": {
                       "description": "Creation timestamp of the object.",
+                      "examples": [
+                        "2026-01-01T00:00:00.000000Z"
+                      ],
                       "format": "date-time",
                       "title": "Created At",
                       "type": [
@@ -3902,6 +4130,9 @@
                     "modified_at": {
                       "anyOf": [
                         {
+                          "examples": [
+                            "2026-01-01T00:00:00.000000Z"
+                          ],
                           "format": "date-time",
                           "type": "string"
                         },
@@ -3968,12 +4199,275 @@
                     "tax_behavior",
                     "is_archived",
                     "product_id",
-                    "unit_amount",
                     "cap_amount",
                     "meter_id",
-                    "meter"
+                    "meter",
+                    "unit_amount"
                   ],
                   "title": "ProductPriceMeteredUnit",
+                  "type": [
+                    "object",
+                    "null"
+                  ]
+                },
+                {
+                  "description": "A metered, usage-based, price for a product, billed from tiers.",
+                  "properties": {
+                    "amount_type": {
+                      "const": "metered_tiers",
+                      "title": "Amount Type",
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    },
+                    "cap_amount": {
+                      "anyOf": [
+                        {
+                          "type": "integer"
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ],
+                      "description": "The maximum amount in cents that can be charged, regardless of the number of units consumed.",
+                      "title": "Cap Amount"
+                    },
+                    "created_at": {
+                      "description": "Creation timestamp of the object.",
+                      "examples": [
+                        "2026-01-01T00:00:00.000000Z"
+                      ],
+                      "format": "date-time",
+                      "title": "Created At",
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    },
+                    "id": {
+                      "description": "The ID of the price.",
+                      "format": "uuid4",
+                      "title": "Id",
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    },
+                    "is_archived": {
+                      "description": "Whether the price is archived and no longer available.",
+                      "title": "Is Archived",
+                      "type": [
+                        "boolean",
+                        "null"
+                      ]
+                    },
+                    "meter": {
+                      "description": "A meter associated to a metered price.",
+                      "properties": {
+                        "custom_label": {
+                          "anyOf": [
+                            {
+                              "type": "string"
+                            },
+                            {
+                              "type": "null"
+                            }
+                          ],
+                          "description": "The label for the custom unit.",
+                          "title": "Custom Label"
+                        },
+                        "custom_multiplier": {
+                          "anyOf": [
+                            {
+                              "type": "integer"
+                            },
+                            {
+                              "type": "null"
+                            }
+                          ],
+                          "description": "The multiplier to convert from base unit to display scale.",
+                          "title": "Custom Multiplier"
+                        },
+                        "id": {
+                          "description": "The ID of the object.",
+                          "format": "uuid4",
+                          "title": "Id",
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "name": {
+                          "description": "The name of the meter.",
+                          "title": "Name",
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "unit": {
+                          "description": "The unit of the meter.",
+                          "title": "MeterUnit",
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        }
+                      },
+                      "required": [
+                        "id",
+                        "name",
+                        "unit",
+                        "custom_label",
+                        "custom_multiplier"
+                      ],
+                      "title": "ProductPriceMeter",
+                      "type": [
+                        "object",
+                        "null"
+                      ]
+                    },
+                    "meter_id": {
+                      "description": "The ID of the meter associated to the price.",
+                      "format": "uuid4",
+                      "title": "Meter Id",
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    },
+                    "modified_at": {
+                      "anyOf": [
+                        {
+                          "examples": [
+                            "2026-01-01T00:00:00.000000Z"
+                          ],
+                          "format": "date-time",
+                          "type": "string"
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ],
+                      "description": "Last modification timestamp of the object.",
+                      "title": "Modified At"
+                    },
+                    "price_currency": {
+                      "description": "The currency in which the customer will be charged.",
+                      "title": "Price Currency",
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    },
+                    "product_id": {
+                      "description": "The ID of the product owning the price.",
+                      "format": "uuid4",
+                      "title": "Product Id",
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    },
+                    "source": {
+                      "description": "The source of the price . `catalog` is a predefined price, while `ad_hoc` is a price created dynamically on a Checkout session.",
+                      "title": "ProductPriceSource",
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    },
+                    "tax_behavior": {
+                      "anyOf": [
+                        {
+                          "title": "TaxBehaviorOption",
+                          "type": "string"
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ],
+                      "description": "The tax behavior of the price. If null, it defaults to the organization's default tax behavior."
+                    },
+                    "tiers": {
+                      "description": "The structure of the shared tiers JSONB column, used by every tiered\nprice type. Purchasable quantity bounds live in the `minimum_units` and\n`maximum_units` columns, not here.",
+                      "properties": {
+                        "tiers": {
+                          "items": {
+                            "description": "A per-unit rate up to and including `bound`.\n\nEach tier starts where the previous one ended. The first starts at\nzero. `bound` is None on the last tier if it's unbounded. Rates are\nin cents and may be fractional.\n\nRates carry no precision bound: this schema reads stored rows, and a\nbound tightened later would stop them loading. `TierInput` holds the\nrules new rates must meet.",
+                            "properties": {
+                              "bound": {
+                                "anyOf": [
+                                  {
+                                    "exclusiveMinimum": 0.0,
+                                    "type": "integer"
+                                  },
+                                  {
+                                    "type": "null"
+                                  }
+                                ],
+                                "title": "Bound"
+                              },
+                              "unit_amount": {
+                                "title": "Unit Amount",
+                                "type": [
+                                  "string",
+                                  "null"
+                                ]
+                              }
+                            },
+                            "required": [
+                              "unit_amount"
+                            ],
+                            "title": "Tier",
+                            "type": [
+                              "object",
+                              "null"
+                            ]
+                          },
+                          "minItems": 1,
+                          "title": "Tiers",
+                          "type": [
+                            "array",
+                            "null"
+                          ]
+                        },
+                        "type": {
+                          "title": "TierType",
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        }
+                      },
+                      "required": [
+                        "type",
+                        "tiers"
+                      ],
+                      "title": "Tiers",
+                      "type": [
+                        "object",
+                        "null"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "created_at",
+                    "modified_at",
+                    "id",
+                    "source",
+                    "amount_type",
+                    "price_currency",
+                    "tax_behavior",
+                    "is_archived",
+                    "product_id",
+                    "cap_amount",
+                    "meter_id",
+                    "meter",
+                    "tiers"
+                  ],
+                  "title": "ProductPriceMeteredTiers",
                   "type": [
                     "object",
                     "null"
@@ -4004,6 +4498,9 @@
                       "properties": {
                         "created_at": {
                           "description": "Creation timestamp of the object.",
+                          "examples": [
+                            "2026-01-01T00:00:00.000000Z"
+                          ],
                           "format": "date-time",
                           "title": "Created At",
                           "type": [
@@ -4045,6 +4542,9 @@
                         "modified_at": {
                           "anyOf": [
                             {
+                              "examples": [
+                                "2026-01-01T00:00:00.000000Z"
+                              ],
                               "format": "date-time",
                               "type": "string"
                             },
@@ -4172,6 +4672,9 @@
                       "properties": {
                         "created_at": {
                           "description": "Creation timestamp of the object.",
+                          "examples": [
+                            "2026-01-01T00:00:00.000000Z"
+                          ],
                           "format": "date-time",
                           "title": "Created At",
                           "type": [
@@ -4213,6 +4716,9 @@
                         "modified_at": {
                           "anyOf": [
                             {
+                              "examples": [
+                                "2026-01-01T00:00:00.000000Z"
+                              ],
                               "format": "date-time",
                               "type": "string"
                             },
@@ -4333,6 +4839,9 @@
                       "properties": {
                         "created_at": {
                           "description": "Creation timestamp of the object.",
+                          "examples": [
+                            "2026-01-01T00:00:00.000000Z"
+                          ],
                           "format": "date-time",
                           "title": "Created At",
                           "type": [
@@ -4374,6 +4883,9 @@
                         "modified_at": {
                           "anyOf": [
                             {
+                              "examples": [
+                                "2026-01-01T00:00:00.000000Z"
+                              ],
                               "format": "date-time",
                               "type": "string"
                             },
@@ -4494,6 +5006,9 @@
                       "properties": {
                         "created_at": {
                           "description": "Creation timestamp of the object.",
+                          "examples": [
+                            "2026-01-01T00:00:00.000000Z"
+                          ],
                           "format": "date-time",
                           "title": "Created At",
                           "type": [
@@ -4535,6 +5050,9 @@
                         "modified_at": {
                           "anyOf": [
                             {
+                              "examples": [
+                                "2026-01-01T00:00:00.000000Z"
+                              ],
                               "format": "date-time",
                               "type": "string"
                             },
@@ -4637,6 +5155,9 @@
                       "properties": {
                         "created_at": {
                           "description": "Creation timestamp of the object.",
+                          "examples": [
+                            "2026-01-01T00:00:00.000000Z"
+                          ],
                           "format": "date-time",
                           "title": "Created At",
                           "type": [
@@ -4678,6 +5199,9 @@
                         "modified_at": {
                           "anyOf": [
                             {
+                              "examples": [
+                                "2026-01-01T00:00:00.000000Z"
+                              ],
                               "format": "date-time",
                               "type": "string"
                             },
@@ -4871,6 +5395,9 @@
                   "properties": {
                     "created_at": {
                       "description": "Creation timestamp of the object.",
+                      "examples": [
+                        "2026-01-01T00:00:00.000000Z"
+                      ],
                       "format": "date-time",
                       "title": "Created At",
                       "type": [
@@ -4936,6 +5463,9 @@
                     "modified_at": {
                       "anyOf": [
                         {
+                          "examples": [
+                            "2026-01-01T00:00:00.000000Z"
+                          ],
                           "format": "date-time",
                           "type": "string"
                         },
@@ -5046,6 +5576,9 @@
                   "properties": {
                     "created_at": {
                       "description": "Creation timestamp of the object.",
+                      "examples": [
+                        "2026-01-01T00:00:00.000000Z"
+                      ],
                       "format": "date-time",
                       "title": "Created At",
                       "type": [
@@ -5111,6 +5644,9 @@
                     "modified_at": {
                       "anyOf": [
                         {
+                          "examples": [
+                            "2026-01-01T00:00:00.000000Z"
+                          ],
                           "format": "date-time",
                           "type": "string"
                         },
@@ -5141,14 +5677,6 @@
                             "null"
                           ]
                         },
-                        "guild_token": {
-                          "readOnly": true,
-                          "title": "Guild Token",
-                          "type": [
-                            "string",
-                            "null"
-                          ]
-                        },
                         "kick_member": {
                           "description": "Whether to kick the member from the Discord server on revocation.",
                           "title": "Kick Member",
@@ -5169,8 +5697,7 @@
                       "required": [
                         "guild_id",
                         "role_id",
-                        "kick_member",
-                        "guild_token"
+                        "kick_member"
                       ],
                       "title": "BenefitDiscordProperties",
                       "type": [
@@ -5237,6 +5764,9 @@
                   "properties": {
                     "created_at": {
                       "description": "Creation timestamp of the object.",
+                      "examples": [
+                        "2026-01-01T00:00:00.000000Z"
+                      ],
                       "format": "date-time",
                       "title": "Created At",
                       "type": [
@@ -5302,6 +5832,9 @@
                     "modified_at": {
                       "anyOf": [
                         {
+                          "examples": [
+                            "2026-01-01T00:00:00.000000Z"
+                          ],
                           "format": "date-time",
                           "type": "string"
                         },
@@ -5424,6 +5957,9 @@
                   "properties": {
                     "created_at": {
                       "description": "Creation timestamp of the object.",
+                      "examples": [
+                        "2026-01-01T00:00:00.000000Z"
+                      ],
                       "format": "date-time",
                       "title": "Created At",
                       "type": [
@@ -5489,6 +6025,9 @@
                     "modified_at": {
                       "anyOf": [
                         {
+                          "examples": [
+                            "2026-01-01T00:00:00.000000Z"
+                          ],
                           "format": "date-time",
                           "type": "string"
                         },
@@ -5603,6 +6142,9 @@
                   "properties": {
                     "created_at": {
                       "description": "Creation timestamp of the object.",
+                      "examples": [
+                        "2026-01-01T00:00:00.000000Z"
+                      ],
                       "format": "date-time",
                       "title": "Created At",
                       "type": [
@@ -5668,6 +6210,9 @@
                     "modified_at": {
                       "anyOf": [
                         {
+                          "examples": [
+                            "2026-01-01T00:00:00.000000Z"
+                          ],
                           "format": "date-time",
                           "type": "string"
                         },
@@ -5852,6 +6397,9 @@
                   "properties": {
                     "created_at": {
                       "description": "Creation timestamp of the object.",
+                      "examples": [
+                        "2026-01-01T00:00:00.000000Z"
+                      ],
                       "format": "date-time",
                       "title": "Created At",
                       "type": [
@@ -5917,6 +6465,9 @@
                     "modified_at": {
                       "anyOf": [
                         {
+                          "examples": [
+                            "2026-01-01T00:00:00.000000Z"
+                          ],
                           "format": "date-time",
                           "type": "string"
                         },
@@ -6032,6 +6583,9 @@
                   "properties": {
                     "created_at": {
                       "description": "Creation timestamp of the object.",
+                      "examples": [
+                        "2026-01-01T00:00:00.000000Z"
+                      ],
                       "format": "date-time",
                       "title": "Created At",
                       "type": [
@@ -6097,6 +6651,9 @@
                     "modified_at": {
                       "anyOf": [
                         {
+                          "examples": [
+                            "2026-01-01T00:00:00.000000Z"
+                          ],
                           "format": "date-time",
                           "type": "string"
                         },
@@ -6183,6 +6740,9 @@
                   "properties": {
                     "created_at": {
                       "description": "Creation timestamp of the object.",
+                      "examples": [
+                        "2026-01-01T00:00:00.000000Z"
+                      ],
                       "format": "date-time",
                       "title": "Created At",
                       "type": [
@@ -6248,6 +6808,9 @@
                     "modified_at": {
                       "anyOf": [
                         {
+                          "examples": [
+                            "2026-01-01T00:00:00.000000Z"
+                          ],
                           "format": "date-time",
                           "type": "string"
                         },
@@ -6442,6 +7005,14 @@
               "null"
             ]
           },
+          "is_deletable": {
+            "description": "Whether the product can be permanently deleted. Products referenced by an order, subscription, trial or discount cannot be deleted.",
+            "title": "Is Deletable",
+            "type": [
+              "boolean",
+              "null"
+            ]
+          },
           "is_recurring": {
             "description": "Whether the product is a subscription.",
             "title": "Is Recurring",
@@ -6515,6 +7086,9 @@
                 "last_modified_at": {
                   "anyOf": [
                     {
+                      "examples": [
+                        "2026-01-01T00:00:00.000000Z"
+                      ],
                       "format": "date-time",
                       "type": "string"
                     },
@@ -6684,6 +7258,9 @@
           "modified_at": {
             "anyOf": [
               {
+                "examples": [
+                  "2026-01-01T00:00:00.000000Z"
+                ],
                 "format": "date-time",
                 "type": "string"
               },
@@ -6737,6 +7314,9 @@
                         },
                         "created_at": {
                           "description": "Creation timestamp of the object.",
+                          "examples": [
+                            "2026-01-01T00:00:00.000000Z"
+                          ],
                           "format": "date-time",
                           "title": "Created At",
                           "type": [
@@ -6773,6 +7353,9 @@
                         "modified_at": {
                           "anyOf": [
                             {
+                              "examples": [
+                                "2026-01-01T00:00:00.000000Z"
+                              ],
                               "format": "date-time",
                               "type": "string"
                             },
@@ -6880,6 +7463,9 @@
                         },
                         "created_at": {
                           "description": "Creation timestamp of the object.",
+                          "examples": [
+                            "2026-01-01T00:00:00.000000Z"
+                          ],
                           "format": "date-time",
                           "title": "Created At",
                           "type": [
@@ -6936,6 +7522,9 @@
                         "modified_at": {
                           "anyOf": [
                             {
+                              "examples": [
+                                "2026-01-01T00:00:00.000000Z"
+                              ],
                               "format": "date-time",
                               "type": "string"
                             },
@@ -7043,8 +7632,10 @@
                     "mapping": {
                       "custom": "#/components/schemas/ProductPriceCustom",
                       "fixed": "#/components/schemas/ProductPriceFixed",
+                      "metered_tiers": "#/components/schemas/ProductPriceMeteredTiers",
                       "metered_unit": "#/components/schemas/ProductPriceMeteredUnit",
-                      "seat_based": "#/components/schemas/ProductPriceSeatBased"
+                      "seat_based": "#/components/schemas/ProductPriceSeatBased",
+                      "unit_based": "#/components/schemas/ProductPriceUnitBased"
                     },
                     "propertyName": "amount_type"
                   },
@@ -7062,6 +7653,9 @@
                         },
                         "created_at": {
                           "description": "Creation timestamp of the object.",
+                          "examples": [
+                            "2026-01-01T00:00:00.000000Z"
+                          ],
                           "format": "date-time",
                           "title": "Created At",
                           "type": [
@@ -7089,6 +7683,9 @@
                         "modified_at": {
                           "anyOf": [
                             {
+                              "examples": [
+                                "2026-01-01T00:00:00.000000Z"
+                              ],
                               "format": "date-time",
                               "type": "string"
                             },
@@ -7176,6 +7773,9 @@
                         },
                         "created_at": {
                           "description": "Creation timestamp of the object.",
+                          "examples": [
+                            "2026-01-01T00:00:00.000000Z"
+                          ],
                           "format": "date-time",
                           "title": "Created At",
                           "type": [
@@ -7223,6 +7823,9 @@
                         "modified_at": {
                           "anyOf": [
                             {
+                              "examples": [
+                                "2026-01-01T00:00:00.000000Z"
+                              ],
                               "format": "date-time",
                               "type": "string"
                             },
@@ -7316,6 +7919,9 @@
                         },
                         "created_at": {
                           "description": "Creation timestamp of the object.",
+                          "examples": [
+                            "2026-01-01T00:00:00.000000Z"
+                          ],
                           "format": "date-time",
                           "title": "Created At",
                           "type": [
@@ -7343,6 +7949,9 @@
                         "modified_at": {
                           "anyOf": [
                             {
+                              "examples": [
+                                "2026-01-01T00:00:00.000000Z"
+                              ],
                               "format": "date-time",
                               "type": "string"
                             },
@@ -7433,6 +8042,7 @@
                                   },
                                   "price_per_seat": {
                                     "description": "Price per seat in cents for this tier",
+                                    "maximum": 9.223372036854776e+18,
                                     "minimum": 0.0,
                                     "title": "Price Per Seat",
                                     "type": [
@@ -7510,6 +8120,237 @@
                       ]
                     },
                     {
+                      "description": "A unit-based price for a product: the buyer picks a quantity of units,\npays for it up-front. On subscriptions, quantity changes are prorated.",
+                      "properties": {
+                        "amount_type": {
+                          "const": "unit_based",
+                          "title": "Amount Type",
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "created_at": {
+                          "description": "Creation timestamp of the object.",
+                          "examples": [
+                            "2026-01-01T00:00:00.000000Z"
+                          ],
+                          "format": "date-time",
+                          "title": "Created At",
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "id": {
+                          "description": "The ID of the price.",
+                          "format": "uuid4",
+                          "title": "Id",
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "is_archived": {
+                          "description": "Whether the price is archived and no longer available.",
+                          "title": "Is Archived",
+                          "type": [
+                            "boolean",
+                            "null"
+                          ]
+                        },
+                        "maximum_units": {
+                          "anyOf": [
+                            {
+                              "type": "integer"
+                            },
+                            {
+                              "type": "null"
+                            }
+                          ],
+                          "description": "The maximum purchasable quantity, from the last tier's bound. `null` for unlimited.",
+                          "readOnly": true,
+                          "title": "Maximum Units"
+                        },
+                        "minimum_units": {
+                          "anyOf": [
+                            {
+                              "type": "integer"
+                            },
+                            {
+                              "type": "null"
+                            }
+                          ],
+                          "description": "The minimum purchasable quantity (inclusive).",
+                          "title": "Minimum Units"
+                        },
+                        "modified_at": {
+                          "anyOf": [
+                            {
+                              "examples": [
+                                "2026-01-01T00:00:00.000000Z"
+                              ],
+                              "format": "date-time",
+                              "type": "string"
+                            },
+                            {
+                              "type": "null"
+                            }
+                          ],
+                          "description": "Last modification timestamp of the object.",
+                          "title": "Modified At"
+                        },
+                        "price_currency": {
+                          "description": "The currency in which the customer will be charged.",
+                          "title": "Price Currency",
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "product_id": {
+                          "description": "The ID of the product owning the price.",
+                          "format": "uuid4",
+                          "title": "Product Id",
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "source": {
+                          "description": "The source of the price . `catalog` is a predefined price, while `ad_hoc` is a price created dynamically on a Checkout session.",
+                          "title": "ProductPriceSource",
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "tax_behavior": {
+                          "anyOf": [
+                            {
+                              "title": "TaxBehaviorOption",
+                              "type": "string"
+                            },
+                            {
+                              "type": "null"
+                            }
+                          ],
+                          "description": "The tax behavior of the price. If null, it defaults to the organization's default tax behavior."
+                        },
+                        "tiers": {
+                          "description": "The structure of the shared tiers JSONB column, used by every tiered\nprice type. Purchasable quantity bounds live in the `minimum_units` and\n`maximum_units` columns, not here.",
+                          "properties": {
+                            "tiers": {
+                              "items": {
+                                "description": "A per-unit rate up to and including `bound`.\n\nEach tier starts where the previous one ended. The first starts at\nzero. `bound` is None on the last tier if it's unbounded. Rates are\nin cents and may be fractional.\n\nRates carry no precision bound: this schema reads stored rows, and a\nbound tightened later would stop them loading. `TierInput` holds the\nrules new rates must meet.",
+                                "properties": {
+                                  "bound": {
+                                    "anyOf": [
+                                      {
+                                        "exclusiveMinimum": 0.0,
+                                        "type": "integer"
+                                      },
+                                      {
+                                        "type": "null"
+                                      }
+                                    ],
+                                    "title": "Bound"
+                                  },
+                                  "unit_amount": {
+                                    "title": "Unit Amount",
+                                    "type": [
+                                      "string",
+                                      "null"
+                                    ]
+                                  }
+                                },
+                                "required": [
+                                  "unit_amount"
+                                ],
+                                "title": "Tier",
+                                "type": [
+                                  "object",
+                                  "null"
+                                ]
+                              },
+                              "minItems": 1,
+                              "title": "Tiers",
+                              "type": [
+                                "array",
+                                "null"
+                              ]
+                            },
+                            "type": {
+                              "title": "TierType",
+                              "type": [
+                                "string",
+                                "null"
+                              ]
+                            }
+                          },
+                          "required": [
+                            "type",
+                            "tiers"
+                          ],
+                          "title": "Tiers",
+                          "type": [
+                            "object",
+                            "null"
+                          ]
+                        },
+                        "unit_label": {
+                          "anyOf": [
+                            {
+                              "additionalProperties": {
+                                "additionalProperties": {
+                                  "type": "string"
+                                },
+                                "type": "object"
+                              },
+                              "examples": [
+                                {
+                                  "en": {
+                                    "=1": "seat",
+                                    "other": "seats"
+                                  }
+                                }
+                              ],
+                              "minLength": 1,
+                              "type": [
+                                "object",
+                                "null"
+                              ]
+                            },
+                            {
+                              "type": "null"
+                            }
+                          ],
+                          "description": "Per-locale unit nouns shown at checkout and on invoices. `null` defaults to \"unit\"/\"units\".",
+                          "title": "Unit Label"
+                        }
+                      },
+                      "required": [
+                        "created_at",
+                        "modified_at",
+                        "id",
+                        "source",
+                        "amount_type",
+                        "price_currency",
+                        "tax_behavior",
+                        "is_archived",
+                        "product_id",
+                        "tiers",
+                        "minimum_units",
+                        "unit_label",
+                        "maximum_units"
+                      ],
+                      "title": "ProductPriceUnitBased",
+                      "type": [
+                        "object",
+                        "null"
+                      ]
+                    },
+                    {
                       "description": "A metered, usage-based, price for a product, with a fixed unit price.",
                       "properties": {
                         "amount_type": {
@@ -7534,6 +8375,9 @@
                         },
                         "created_at": {
                           "description": "Creation timestamp of the object.",
+                          "examples": [
+                            "2026-01-01T00:00:00.000000Z"
+                          ],
                           "format": "date-time",
                           "title": "Created At",
                           "type": [
@@ -7636,6 +8480,9 @@
                         "modified_at": {
                           "anyOf": [
                             {
+                              "examples": [
+                                "2026-01-01T00:00:00.000000Z"
+                              ],
                               "format": "date-time",
                               "type": "string"
                             },
@@ -7702,12 +8549,275 @@
                         "tax_behavior",
                         "is_archived",
                         "product_id",
-                        "unit_amount",
                         "cap_amount",
                         "meter_id",
-                        "meter"
+                        "meter",
+                        "unit_amount"
                       ],
                       "title": "ProductPriceMeteredUnit",
+                      "type": [
+                        "object",
+                        "null"
+                      ]
+                    },
+                    {
+                      "description": "A metered, usage-based, price for a product, billed from tiers.",
+                      "properties": {
+                        "amount_type": {
+                          "const": "metered_tiers",
+                          "title": "Amount Type",
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "cap_amount": {
+                          "anyOf": [
+                            {
+                              "type": "integer"
+                            },
+                            {
+                              "type": "null"
+                            }
+                          ],
+                          "description": "The maximum amount in cents that can be charged, regardless of the number of units consumed.",
+                          "title": "Cap Amount"
+                        },
+                        "created_at": {
+                          "description": "Creation timestamp of the object.",
+                          "examples": [
+                            "2026-01-01T00:00:00.000000Z"
+                          ],
+                          "format": "date-time",
+                          "title": "Created At",
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "id": {
+                          "description": "The ID of the price.",
+                          "format": "uuid4",
+                          "title": "Id",
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "is_archived": {
+                          "description": "Whether the price is archived and no longer available.",
+                          "title": "Is Archived",
+                          "type": [
+                            "boolean",
+                            "null"
+                          ]
+                        },
+                        "meter": {
+                          "description": "A meter associated to a metered price.",
+                          "properties": {
+                            "custom_label": {
+                              "anyOf": [
+                                {
+                                  "type": "string"
+                                },
+                                {
+                                  "type": "null"
+                                }
+                              ],
+                              "description": "The label for the custom unit.",
+                              "title": "Custom Label"
+                            },
+                            "custom_multiplier": {
+                              "anyOf": [
+                                {
+                                  "type": "integer"
+                                },
+                                {
+                                  "type": "null"
+                                }
+                              ],
+                              "description": "The multiplier to convert from base unit to display scale.",
+                              "title": "Custom Multiplier"
+                            },
+                            "id": {
+                              "description": "The ID of the object.",
+                              "format": "uuid4",
+                              "title": "Id",
+                              "type": [
+                                "string",
+                                "null"
+                              ]
+                            },
+                            "name": {
+                              "description": "The name of the meter.",
+                              "title": "Name",
+                              "type": [
+                                "string",
+                                "null"
+                              ]
+                            },
+                            "unit": {
+                              "description": "The unit of the meter.",
+                              "title": "MeterUnit",
+                              "type": [
+                                "string",
+                                "null"
+                              ]
+                            }
+                          },
+                          "required": [
+                            "id",
+                            "name",
+                            "unit",
+                            "custom_label",
+                            "custom_multiplier"
+                          ],
+                          "title": "ProductPriceMeter",
+                          "type": [
+                            "object",
+                            "null"
+                          ]
+                        },
+                        "meter_id": {
+                          "description": "The ID of the meter associated to the price.",
+                          "format": "uuid4",
+                          "title": "Meter Id",
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "modified_at": {
+                          "anyOf": [
+                            {
+                              "examples": [
+                                "2026-01-01T00:00:00.000000Z"
+                              ],
+                              "format": "date-time",
+                              "type": "string"
+                            },
+                            {
+                              "type": "null"
+                            }
+                          ],
+                          "description": "Last modification timestamp of the object.",
+                          "title": "Modified At"
+                        },
+                        "price_currency": {
+                          "description": "The currency in which the customer will be charged.",
+                          "title": "Price Currency",
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "product_id": {
+                          "description": "The ID of the product owning the price.",
+                          "format": "uuid4",
+                          "title": "Product Id",
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "source": {
+                          "description": "The source of the price . `catalog` is a predefined price, while `ad_hoc` is a price created dynamically on a Checkout session.",
+                          "title": "ProductPriceSource",
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "tax_behavior": {
+                          "anyOf": [
+                            {
+                              "title": "TaxBehaviorOption",
+                              "type": "string"
+                            },
+                            {
+                              "type": "null"
+                            }
+                          ],
+                          "description": "The tax behavior of the price. If null, it defaults to the organization's default tax behavior."
+                        },
+                        "tiers": {
+                          "description": "The structure of the shared tiers JSONB column, used by every tiered\nprice type. Purchasable quantity bounds live in the `minimum_units` and\n`maximum_units` columns, not here.",
+                          "properties": {
+                            "tiers": {
+                              "items": {
+                                "description": "A per-unit rate up to and including `bound`.\n\nEach tier starts where the previous one ended. The first starts at\nzero. `bound` is None on the last tier if it's unbounded. Rates are\nin cents and may be fractional.\n\nRates carry no precision bound: this schema reads stored rows, and a\nbound tightened later would stop them loading. `TierInput` holds the\nrules new rates must meet.",
+                                "properties": {
+                                  "bound": {
+                                    "anyOf": [
+                                      {
+                                        "exclusiveMinimum": 0.0,
+                                        "type": "integer"
+                                      },
+                                      {
+                                        "type": "null"
+                                      }
+                                    ],
+                                    "title": "Bound"
+                                  },
+                                  "unit_amount": {
+                                    "title": "Unit Amount",
+                                    "type": [
+                                      "string",
+                                      "null"
+                                    ]
+                                  }
+                                },
+                                "required": [
+                                  "unit_amount"
+                                ],
+                                "title": "Tier",
+                                "type": [
+                                  "object",
+                                  "null"
+                                ]
+                              },
+                              "minItems": 1,
+                              "title": "Tiers",
+                              "type": [
+                                "array",
+                                "null"
+                              ]
+                            },
+                            "type": {
+                              "title": "TierType",
+                              "type": [
+                                "string",
+                                "null"
+                              ]
+                            }
+                          },
+                          "required": [
+                            "type",
+                            "tiers"
+                          ],
+                          "title": "Tiers",
+                          "type": [
+                            "object",
+                            "null"
+                          ]
+                        }
+                      },
+                      "required": [
+                        "created_at",
+                        "modified_at",
+                        "id",
+                        "source",
+                        "amount_type",
+                        "price_currency",
+                        "tax_behavior",
+                        "is_archived",
+                        "product_id",
+                        "cap_amount",
+                        "meter_id",
+                        "meter",
+                        "tiers"
+                      ],
+                      "title": "ProductPriceMeteredTiers",
                       "type": [
                         "object",
                         "null"
@@ -7797,6 +8907,7 @@
           "is_archived",
           "organization_id",
           "metadata",
+          "is_deletable",
           "prices",
           "benefits",
           "medias",
@@ -7836,6 +8947,9 @@
       "resumes_at": {
         "anyOf": [
           {
+            "examples": [
+              "2026-01-01T00:00:00.000000Z"
+            ],
             "format": "date-time",
             "type": "string"
           },
@@ -7861,6 +8975,9 @@
       "started_at": {
         "anyOf": [
           {
+            "examples": [
+              "2026-01-01T00:00:00.000000Z"
+            ],
             "format": "date-time",
             "type": "string"
           },
@@ -7882,6 +8999,9 @@
       "trial_end": {
         "anyOf": [
           {
+            "examples": [
+              "2026-01-01T00:00:00.000000Z"
+            ],
             "format": "date-time",
             "type": "string"
           },
@@ -7895,6 +9015,9 @@
       "trial_start": {
         "anyOf": [
           {
+            "examples": [
+              "2026-01-01T00:00:00.000000Z"
+            ],
             "format": "date-time",
             "type": "string"
           },
@@ -7904,6 +9027,18 @@
         ],
         "description": "The start timestamp of the trial period, if any.",
         "title": "Trial Start"
+      },
+      "units": {
+        "anyOf": [
+          {
+            "type": "integer"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "description": "The number of units for unit-based subscriptions. None for non-unit subscriptions.",
+        "title": "Units"
       }
     },
     "required": [
@@ -7933,6 +9068,7 @@
       "product_id",
       "discount_id",
       "checkout_id",
+      "units",
       "customer_cancellation_reason",
       "customer_cancellation_comment",
       "metadata",

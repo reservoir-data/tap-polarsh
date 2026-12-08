@@ -123,6 +123,15 @@
     {
       "breadcrumb": [
         "properties",
+        "onboarding_resubmission_requested_at"
+      ],
+      "metadata": {
+        "inclusion": "available"
+      }
+    },
+    {
+      "breadcrumb": [
+        "properties",
         "sso_enforced"
       ],
       "metadata": {
@@ -235,6 +244,17 @@
         "customer_email_settings",
         "properties",
         "order_confirmation"
+      ],
+      "metadata": {
+        "inclusion": "available"
+      }
+    },
+    {
+      "breadcrumb": [
+        "properties",
+        "customer_email_settings",
+        "properties",
+        "payment_method_expiration_reminder"
       ],
       "metadata": {
         "inclusion": "available"
@@ -449,6 +469,19 @@
         "properties",
         "subscription",
         "properties",
+        "update_units"
+      ],
+      "metadata": {
+        "inclusion": "available"
+      }
+    },
+    {
+      "breadcrumb": [
+        "properties",
+        "customer_portal_settings",
+        "properties",
+        "subscription",
+        "properties",
         "pause"
       ],
       "metadata": {
@@ -474,6 +507,35 @@
         "customer",
         "properties",
         "allow_email_change"
+      ],
+      "metadata": {
+        "inclusion": "available"
+      }
+    },
+    {
+      "breadcrumb": [
+        "properties",
+        "dispute_settings"
+      ],
+      "metadata": {
+        "inclusion": "available"
+      }
+    },
+    {
+      "breadcrumb": [
+        "properties",
+        "dispute_settings",
+        "properties",
+        "auto_accept_below_amount"
+      ],
+      "metadata": {
+        "inclusion": "available"
+      }
+    },
+    {
+      "breadcrumb": [
+        "properties",
+        "embed_hosts"
       ],
       "metadata": {
         "inclusion": "available"
@@ -699,258 +761,7 @@
         "anyOf": [
           {
             "title": "CountryAlpha2",
-            "type": "string",
-            "x-speakeasy-enums": [
-              "AD",
-              "AE",
-              "AF",
-              "AG",
-              "AI",
-              "AL",
-              "AM",
-              "AO",
-              "AQ",
-              "AR",
-              "AS",
-              "AT",
-              "AU",
-              "AW",
-              "AX",
-              "AZ",
-              "BA",
-              "BB",
-              "BD",
-              "BE",
-              "BF",
-              "BG",
-              "BH",
-              "BI",
-              "BJ",
-              "BL",
-              "BM",
-              "BN",
-              "BO",
-              "BQ",
-              "BR",
-              "BS",
-              "BT",
-              "BV",
-              "BW",
-              "BY",
-              "BZ",
-              "CA",
-              "CC",
-              "CD",
-              "CF",
-              "CG",
-              "CH",
-              "CI",
-              "CK",
-              "CL",
-              "CM",
-              "CN",
-              "CO",
-              "CR",
-              "CU",
-              "CV",
-              "CW",
-              "CX",
-              "CY",
-              "CZ",
-              "DE",
-              "DJ",
-              "DK",
-              "DM",
-              "DO",
-              "DZ",
-              "EC",
-              "EE",
-              "EG",
-              "EH",
-              "ER",
-              "ES",
-              "ET",
-              "FI",
-              "FJ",
-              "FK",
-              "FM",
-              "FO",
-              "FR",
-              "GA",
-              "GB",
-              "GD",
-              "GE",
-              "GF",
-              "GG",
-              "GH",
-              "GI",
-              "GL",
-              "GM",
-              "GN",
-              "GP",
-              "GQ",
-              "GR",
-              "GS",
-              "GT",
-              "GU",
-              "GW",
-              "GY",
-              "HK",
-              "HM",
-              "HN",
-              "HR",
-              "HT",
-              "HU",
-              "ID",
-              "IE",
-              "IL",
-              "IM",
-              "IN",
-              "IO",
-              "IQ",
-              "IR",
-              "IS",
-              "IT",
-              "JE",
-              "JM",
-              "JO",
-              "JP",
-              "KE",
-              "KG",
-              "KH",
-              "KI",
-              "KM",
-              "KN",
-              "KP",
-              "KR",
-              "KW",
-              "KY",
-              "KZ",
-              "LA",
-              "LB",
-              "LC",
-              "LI",
-              "LK",
-              "LR",
-              "LS",
-              "LT",
-              "LU",
-              "LV",
-              "LY",
-              "MA",
-              "MC",
-              "MD",
-              "ME",
-              "MF",
-              "MG",
-              "MH",
-              "MK",
-              "ML",
-              "MM",
-              "MN",
-              "MO",
-              "MP",
-              "MQ",
-              "MR",
-              "MS",
-              "MT",
-              "MU",
-              "MV",
-              "MW",
-              "MX",
-              "MY",
-              "MZ",
-              "NA",
-              "NC",
-              "NE",
-              "NF",
-              "NG",
-              "NI",
-              "NL",
-              "NO",
-              "NP",
-              "NR",
-              "NU",
-              "NZ",
-              "OM",
-              "PA",
-              "PE",
-              "PF",
-              "PG",
-              "PH",
-              "PK",
-              "PL",
-              "PM",
-              "PN",
-              "PR",
-              "PS",
-              "PT",
-              "PW",
-              "PY",
-              "QA",
-              "RE",
-              "RO",
-              "RS",
-              "RU",
-              "RW",
-              "SA",
-              "SB",
-              "SC",
-              "SD",
-              "SE",
-              "SG",
-              "SH",
-              "SI",
-              "SJ",
-              "SK",
-              "SL",
-              "SM",
-              "SN",
-              "SO",
-              "SR",
-              "SS",
-              "ST",
-              "SV",
-              "SX",
-              "SY",
-              "SZ",
-              "TC",
-              "TD",
-              "TF",
-              "TG",
-              "TH",
-              "TJ",
-              "TK",
-              "TL",
-              "TM",
-              "TN",
-              "TO",
-              "TR",
-              "TT",
-              "TV",
-              "TW",
-              "TZ",
-              "UA",
-              "UG",
-              "UM",
-              "US",
-              "UY",
-              "UZ",
-              "VA",
-              "VC",
-              "VE",
-              "VG",
-              "VI",
-              "VN",
-              "VU",
-              "WF",
-              "WS",
-              "YE",
-              "YT",
-              "ZA",
-              "ZM",
-              "ZW"
-            ]
+            "type": "string"
           },
           {
             "type": "null"
@@ -972,6 +783,13 @@
         "properties": {
           "order_confirmation": {
             "title": "Order Confirmation",
+            "type": [
+              "boolean",
+              "null"
+            ]
+          },
+          "payment_method_expiration_reminder": {
+            "title": "Payment Method Expiration Reminder",
             "type": [
               "boolean",
               "null"
@@ -1064,6 +882,7 @@
         },
         "required": [
           "order_confirmation",
+          "payment_method_expiration_reminder",
           "subscription_cancellation",
           "subscription_confirmation",
           "subscription_cycled",
@@ -1120,6 +939,13 @@
               },
               "update_seats": {
                 "title": "Update Seats",
+                "type": [
+                  "boolean",
+                  "null"
+                ]
+              },
+              "update_units": {
+                "title": "Update Units",
                 "type": [
                   "boolean",
                   "null"
@@ -1185,6 +1011,9 @@
       "details_submitted_at": {
         "anyOf": [
           {
+            "examples": [
+              "2026-01-01T00:00:00.000000Z"
+            ],
             "format": "date-time",
             "type": "string"
           },
@@ -1194,6 +1023,30 @@
         ],
         "description": "When the business details were submitted for review.",
         "title": "Details Submitted At"
+      },
+      "dispute_settings": {
+        "description": "`auto_accept_below_amount` is in Polar's settlement currency (USD).",
+        "properties": {
+          "auto_accept_below_amount": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Auto Accept Below Amount"
+          }
+        },
+        "required": [
+          "auto_accept_below_amount"
+        ],
+        "title": "OrganizationDisputeSettings",
+        "type": [
+          "object",
+          "null"
+        ]
       },
       "email": {
         "anyOf": [
@@ -1206,6 +1059,17 @@
         ],
         "description": "Public support email.",
         "title": "Email"
+      },
+      "embed_hosts": {
+        "description": "Hosts allowed to embed this organization's checkout. An entry is a host and an optional port, without a scheme: HTTPS is always allowed, and HTTP too for local hosts — `localhost`, any `.localhost` or `.local` name, and loopback or private addresses. `*.example.com` matches any subdomain, but not `example.com` itself. An app origin such as `chrome-extension://abcdef` carries its scheme, having no host to match on.",
+        "items": {
+          "type": "string"
+        },
+        "title": "Embed Hosts",
+        "type": [
+          "array",
+          "null"
+        ]
       },
       "feature_settings": {
         "anyOf": [
@@ -1224,6 +1088,15 @@
                 "default": false,
                 "description": "If this organization has the split product navigation (Billing / Compass / Customers) enabled in the dashboard",
                 "title": "Compass Enabled",
+                "type": [
+                  "boolean",
+                  "null"
+                ]
+              },
+              "dispute_auto_accept_enabled": {
+                "default": false,
+                "description": "If this organization can set a threshold below which Polar concedes disputes on its behalf. Requires `disputes_enabled`.",
+                "title": "Dispute Auto Accept Enabled",
                 "type": [
                   "boolean",
                   "null"
@@ -1260,6 +1133,15 @@
                 "default": false,
                 "description": "If this organization can migrate its billing from another provider (e.g. Stripe) to Polar.",
                 "title": "Merchant Migration Enabled",
+                "type": [
+                  "boolean",
+                  "null"
+                ]
+              },
+              "meter_cycling_enabled": {
+                "default": false,
+                "description": "If this organization can set a separate meter cycle on recurring products (a meter interval independent of the billing interval).",
+                "title": "Meter Cycling Enabled",
                 "type": [
                   "boolean",
                   "null"
@@ -1302,15 +1184,6 @@
                 "default": false,
                 "description": "If this organization has access to reset proration behavior.",
                 "title": "Reset Proration Behavior Enabled",
-                "type": [
-                  "boolean",
-                  "null"
-                ]
-              },
-              "seat_based_pricing_enabled": {
-                "default": false,
-                "description": "If this organization has seat-based pricing enabled",
-                "title": "Seat Based Pricing Enabled",
                 "type": [
                   "boolean",
                   "null"
@@ -1365,6 +1238,9 @@
       "modified_at": {
         "anyOf": [
           {
+            "examples": [
+              "2026-01-01T00:00:00.000000Z"
+            ],
             "format": "date-time",
             "type": "string"
           },
@@ -1382,6 +1258,22 @@
           "string",
           "null"
         ]
+      },
+      "onboarding_resubmission_requested_at": {
+        "anyOf": [
+          {
+            "examples": [
+              "2026-01-01T00:00:00.000000Z"
+            ],
+            "format": "date-time",
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "description": "When Polar requested that the organization review and resubmit its onboarding information, if applicable.",
+        "title": "Onboarding Resubmission Requested At"
       },
       "payout_account_id": {
         "anyOf": [
@@ -1547,6 +1439,7 @@
       "socials",
       "status",
       "details_submitted_at",
+      "onboarding_resubmission_requested_at",
       "sso_enforced",
       "default_presentment_currency",
       "default_tax_behavior",
@@ -1554,6 +1447,8 @@
       "subscription_settings",
       "customer_email_settings",
       "customer_portal_settings",
+      "dispute_settings",
+      "embed_hosts",
       "account_id",
       "payout_account_id",
       "capabilities"

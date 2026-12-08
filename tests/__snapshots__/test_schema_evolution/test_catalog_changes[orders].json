@@ -204,6 +204,15 @@
     {
       "breadcrumb": [
         "properties",
+        "units"
+      ],
+      "metadata": {
+        "inclusion": "available"
+      }
+    },
+    {
+      "breadcrumb": [
+        "properties",
         "customer_id"
       ],
       "metadata": {
@@ -481,6 +490,17 @@
         "properties",
         "customer",
         "properties",
+        "first_user_event_at"
+      ],
+      "metadata": {
+        "inclusion": "available"
+      }
+    },
+    {
+      "breadcrumb": [
+        "properties",
+        "customer",
+        "properties",
         "avatar_url"
       ],
       "metadata": {
@@ -598,257 +618,6 @@
                 "type": [
                   "string",
                   "null"
-                ],
-                "x-speakeasy-enums": [
-                  "AD",
-                  "AE",
-                  "AF",
-                  "AG",
-                  "AI",
-                  "AL",
-                  "AM",
-                  "AO",
-                  "AQ",
-                  "AR",
-                  "AS",
-                  "AT",
-                  "AU",
-                  "AW",
-                  "AX",
-                  "AZ",
-                  "BA",
-                  "BB",
-                  "BD",
-                  "BE",
-                  "BF",
-                  "BG",
-                  "BH",
-                  "BI",
-                  "BJ",
-                  "BL",
-                  "BM",
-                  "BN",
-                  "BO",
-                  "BQ",
-                  "BR",
-                  "BS",
-                  "BT",
-                  "BV",
-                  "BW",
-                  "BY",
-                  "BZ",
-                  "CA",
-                  "CC",
-                  "CD",
-                  "CF",
-                  "CG",
-                  "CH",
-                  "CI",
-                  "CK",
-                  "CL",
-                  "CM",
-                  "CN",
-                  "CO",
-                  "CR",
-                  "CU",
-                  "CV",
-                  "CW",
-                  "CX",
-                  "CY",
-                  "CZ",
-                  "DE",
-                  "DJ",
-                  "DK",
-                  "DM",
-                  "DO",
-                  "DZ",
-                  "EC",
-                  "EE",
-                  "EG",
-                  "EH",
-                  "ER",
-                  "ES",
-                  "ET",
-                  "FI",
-                  "FJ",
-                  "FK",
-                  "FM",
-                  "FO",
-                  "FR",
-                  "GA",
-                  "GB",
-                  "GD",
-                  "GE",
-                  "GF",
-                  "GG",
-                  "GH",
-                  "GI",
-                  "GL",
-                  "GM",
-                  "GN",
-                  "GP",
-                  "GQ",
-                  "GR",
-                  "GS",
-                  "GT",
-                  "GU",
-                  "GW",
-                  "GY",
-                  "HK",
-                  "HM",
-                  "HN",
-                  "HR",
-                  "HT",
-                  "HU",
-                  "ID",
-                  "IE",
-                  "IL",
-                  "IM",
-                  "IN",
-                  "IO",
-                  "IQ",
-                  "IR",
-                  "IS",
-                  "IT",
-                  "JE",
-                  "JM",
-                  "JO",
-                  "JP",
-                  "KE",
-                  "KG",
-                  "KH",
-                  "KI",
-                  "KM",
-                  "KN",
-                  "KP",
-                  "KR",
-                  "KW",
-                  "KY",
-                  "KZ",
-                  "LA",
-                  "LB",
-                  "LC",
-                  "LI",
-                  "LK",
-                  "LR",
-                  "LS",
-                  "LT",
-                  "LU",
-                  "LV",
-                  "LY",
-                  "MA",
-                  "MC",
-                  "MD",
-                  "ME",
-                  "MF",
-                  "MG",
-                  "MH",
-                  "MK",
-                  "ML",
-                  "MM",
-                  "MN",
-                  "MO",
-                  "MP",
-                  "MQ",
-                  "MR",
-                  "MS",
-                  "MT",
-                  "MU",
-                  "MV",
-                  "MW",
-                  "MX",
-                  "MY",
-                  "MZ",
-                  "NA",
-                  "NC",
-                  "NE",
-                  "NF",
-                  "NG",
-                  "NI",
-                  "NL",
-                  "NO",
-                  "NP",
-                  "NR",
-                  "NU",
-                  "NZ",
-                  "OM",
-                  "PA",
-                  "PE",
-                  "PF",
-                  "PG",
-                  "PH",
-                  "PK",
-                  "PL",
-                  "PM",
-                  "PN",
-                  "PR",
-                  "PS",
-                  "PT",
-                  "PW",
-                  "PY",
-                  "QA",
-                  "RE",
-                  "RO",
-                  "RS",
-                  "RU",
-                  "RW",
-                  "SA",
-                  "SB",
-                  "SC",
-                  "SD",
-                  "SE",
-                  "SG",
-                  "SH",
-                  "SI",
-                  "SJ",
-                  "SK",
-                  "SL",
-                  "SM",
-                  "SN",
-                  "SO",
-                  "SR",
-                  "SS",
-                  "ST",
-                  "SV",
-                  "SX",
-                  "SY",
-                  "SZ",
-                  "TC",
-                  "TD",
-                  "TF",
-                  "TG",
-                  "TH",
-                  "TJ",
-                  "TK",
-                  "TL",
-                  "TM",
-                  "TN",
-                  "TO",
-                  "TR",
-                  "TT",
-                  "TV",
-                  "TW",
-                  "TZ",
-                  "UA",
-                  "UG",
-                  "UM",
-                  "US",
-                  "UY",
-                  "UZ",
-                  "VA",
-                  "VC",
-                  "VE",
-                  "VG",
-                  "VI",
-                  "VN",
-                  "VU",
-                  "WF",
-                  "WS",
-                  "YE",
-                  "YT",
-                  "ZA",
-                  "ZM",
-                  "ZW"
                 ]
               },
               "line1": {
@@ -970,6 +739,9 @@
               "type": "boolean"
             },
             {
+              "examples": [
+                "2026-01-01T00:00:00.000000Z"
+              ],
               "format": "date-time",
               "type": "string"
             },
@@ -1023,257 +795,6 @@
                     "type": [
                       "string",
                       "null"
-                    ],
-                    "x-speakeasy-enums": [
-                      "AD",
-                      "AE",
-                      "AF",
-                      "AG",
-                      "AI",
-                      "AL",
-                      "AM",
-                      "AO",
-                      "AQ",
-                      "AR",
-                      "AS",
-                      "AT",
-                      "AU",
-                      "AW",
-                      "AX",
-                      "AZ",
-                      "BA",
-                      "BB",
-                      "BD",
-                      "BE",
-                      "BF",
-                      "BG",
-                      "BH",
-                      "BI",
-                      "BJ",
-                      "BL",
-                      "BM",
-                      "BN",
-                      "BO",
-                      "BQ",
-                      "BR",
-                      "BS",
-                      "BT",
-                      "BV",
-                      "BW",
-                      "BY",
-                      "BZ",
-                      "CA",
-                      "CC",
-                      "CD",
-                      "CF",
-                      "CG",
-                      "CH",
-                      "CI",
-                      "CK",
-                      "CL",
-                      "CM",
-                      "CN",
-                      "CO",
-                      "CR",
-                      "CU",
-                      "CV",
-                      "CW",
-                      "CX",
-                      "CY",
-                      "CZ",
-                      "DE",
-                      "DJ",
-                      "DK",
-                      "DM",
-                      "DO",
-                      "DZ",
-                      "EC",
-                      "EE",
-                      "EG",
-                      "EH",
-                      "ER",
-                      "ES",
-                      "ET",
-                      "FI",
-                      "FJ",
-                      "FK",
-                      "FM",
-                      "FO",
-                      "FR",
-                      "GA",
-                      "GB",
-                      "GD",
-                      "GE",
-                      "GF",
-                      "GG",
-                      "GH",
-                      "GI",
-                      "GL",
-                      "GM",
-                      "GN",
-                      "GP",
-                      "GQ",
-                      "GR",
-                      "GS",
-                      "GT",
-                      "GU",
-                      "GW",
-                      "GY",
-                      "HK",
-                      "HM",
-                      "HN",
-                      "HR",
-                      "HT",
-                      "HU",
-                      "ID",
-                      "IE",
-                      "IL",
-                      "IM",
-                      "IN",
-                      "IO",
-                      "IQ",
-                      "IR",
-                      "IS",
-                      "IT",
-                      "JE",
-                      "JM",
-                      "JO",
-                      "JP",
-                      "KE",
-                      "KG",
-                      "KH",
-                      "KI",
-                      "KM",
-                      "KN",
-                      "KP",
-                      "KR",
-                      "KW",
-                      "KY",
-                      "KZ",
-                      "LA",
-                      "LB",
-                      "LC",
-                      "LI",
-                      "LK",
-                      "LR",
-                      "LS",
-                      "LT",
-                      "LU",
-                      "LV",
-                      "LY",
-                      "MA",
-                      "MC",
-                      "MD",
-                      "ME",
-                      "MF",
-                      "MG",
-                      "MH",
-                      "MK",
-                      "ML",
-                      "MM",
-                      "MN",
-                      "MO",
-                      "MP",
-                      "MQ",
-                      "MR",
-                      "MS",
-                      "MT",
-                      "MU",
-                      "MV",
-                      "MW",
-                      "MX",
-                      "MY",
-                      "MZ",
-                      "NA",
-                      "NC",
-                      "NE",
-                      "NF",
-                      "NG",
-                      "NI",
-                      "NL",
-                      "NO",
-                      "NP",
-                      "NR",
-                      "NU",
-                      "NZ",
-                      "OM",
-                      "PA",
-                      "PE",
-                      "PF",
-                      "PG",
-                      "PH",
-                      "PK",
-                      "PL",
-                      "PM",
-                      "PN",
-                      "PR",
-                      "PS",
-                      "PT",
-                      "PW",
-                      "PY",
-                      "QA",
-                      "RE",
-                      "RO",
-                      "RS",
-                      "RU",
-                      "RW",
-                      "SA",
-                      "SB",
-                      "SC",
-                      "SD",
-                      "SE",
-                      "SG",
-                      "SH",
-                      "SI",
-                      "SJ",
-                      "SK",
-                      "SL",
-                      "SM",
-                      "SN",
-                      "SO",
-                      "SR",
-                      "SS",
-                      "ST",
-                      "SV",
-                      "SX",
-                      "SY",
-                      "SZ",
-                      "TC",
-                      "TD",
-                      "TF",
-                      "TG",
-                      "TH",
-                      "TJ",
-                      "TK",
-                      "TL",
-                      "TM",
-                      "TN",
-                      "TO",
-                      "TR",
-                      "TT",
-                      "TV",
-                      "TW",
-                      "TZ",
-                      "UA",
-                      "UG",
-                      "UM",
-                      "US",
-                      "UY",
-                      "UZ",
-                      "VA",
-                      "VC",
-                      "VE",
-                      "VG",
-                      "VI",
-                      "VN",
-                      "VU",
-                      "WF",
-                      "WS",
-                      "YE",
-                      "YT",
-                      "ZA",
-                      "ZM",
-                      "ZW"
                     ]
                   },
                   "line1": {
@@ -1372,6 +893,9 @@
           "deleted_at": {
             "anyOf": [
               {
+                "examples": [
+                  "2026-01-01T00:00:00.000000Z"
+                ],
                 "format": "date-time",
                 "type": "string"
               },
@@ -1413,6 +937,22 @@
             ],
             "description": "The ID of the customer in your system. This must be unique within the organization. Once set, it can't be updated.",
             "title": "External Id"
+          },
+          "first_user_event_at": {
+            "anyOf": [
+              {
+                "examples": [
+                  "2026-01-01T00:00:00.000000Z"
+                ],
+                "format": "date-time",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Timestamp of the first event ingested for this customer. Can predate `created_at`, and is null if no event was ever ingested.",
+            "title": "First User Event At"
           },
           "id": {
             "description": "The ID of the customer.",
@@ -1459,6 +999,9 @@
           "modified_at": {
             "anyOf": [
               {
+                "examples": [
+                  "2026-01-01T00:00:00.000000Z"
+                ],
                 "format": "date-time",
                 "type": "string"
               },
@@ -1623,6 +1166,7 @@
           "tax_id",
           "organization_id",
           "deleted_at",
+          "first_user_event_at",
           "avatar_url"
         ],
         "title": "OrderCustomer",
@@ -1695,6 +1239,9 @@
                   },
                   "created_at": {
                     "description": "Creation timestamp of the object.",
+                    "examples": [
+                      "2026-01-01T00:00:00.000000Z"
+                    ],
                     "format": "date-time",
                     "title": "Created At",
                     "type": [
@@ -1723,6 +1270,9 @@
                   "ends_at": {
                     "anyOf": [
                       {
+                        "examples": [
+                          "2026-01-01T00:00:00.000000Z"
+                        ],
                         "format": "date-time",
                         "type": "string"
                       },
@@ -1754,6 +1304,18 @@
                     "description": "Maximum number of times the discount can be redeemed.",
                     "title": "Max Redemptions"
                   },
+                  "max_redemptions_per_customer": {
+                    "anyOf": [
+                      {
+                        "type": "integer"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ],
+                    "description": "Maximum number of times the discount can be redeemed by a single customer.",
+                    "title": "Max Redemptions Per Customer"
+                  },
                   "metadata": {
                     "additionalProperties": {
                       "anyOf": [
@@ -1779,6 +1341,9 @@
                   "modified_at": {
                     "anyOf": [
                       {
+                        "examples": [
+                          "2026-01-01T00:00:00.000000Z"
+                        ],
                         "format": "date-time",
                         "type": "string"
                       },
@@ -1820,6 +1385,9 @@
                   "starts_at": {
                     "anyOf": [
                       {
+                        "examples": [
+                          "2026-01-01T00:00:00.000000Z"
+                        ],
                         "format": "date-time",
                         "type": "string"
                       },
@@ -1853,6 +1421,7 @@
                   "starts_at",
                   "ends_at",
                   "max_redemptions",
+                  "max_redemptions_per_customer",
                   "redemptions_count",
                   "organization_id"
                 ],
@@ -1906,6 +1475,9 @@
                   },
                   "created_at": {
                     "description": "Creation timestamp of the object.",
+                    "examples": [
+                      "2026-01-01T00:00:00.000000Z"
+                    ],
                     "format": "date-time",
                     "title": "Created At",
                     "type": [
@@ -1941,6 +1513,9 @@
                   "ends_at": {
                     "anyOf": [
                       {
+                        "examples": [
+                          "2026-01-01T00:00:00.000000Z"
+                        ],
                         "format": "date-time",
                         "type": "string"
                       },
@@ -1972,6 +1547,18 @@
                     "description": "Maximum number of times the discount can be redeemed.",
                     "title": "Max Redemptions"
                   },
+                  "max_redemptions_per_customer": {
+                    "anyOf": [
+                      {
+                        "type": "integer"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ],
+                    "description": "Maximum number of times the discount can be redeemed by a single customer.",
+                    "title": "Max Redemptions Per Customer"
+                  },
                   "metadata": {
                     "additionalProperties": {
                       "anyOf": [
@@ -1997,6 +1584,9 @@
                   "modified_at": {
                     "anyOf": [
                       {
+                        "examples": [
+                          "2026-01-01T00:00:00.000000Z"
+                        ],
                         "format": "date-time",
                         "type": "string"
                       },
@@ -2038,6 +1628,9 @@
                   "starts_at": {
                     "anyOf": [
                       {
+                        "examples": [
+                          "2026-01-01T00:00:00.000000Z"
+                        ],
                         "format": "date-time",
                         "type": "string"
                       },
@@ -2072,6 +1665,7 @@
                   "starts_at",
                   "ends_at",
                   "max_redemptions",
+                  "max_redemptions_per_customer",
                   "redemptions_count",
                   "organization_id"
                 ],
@@ -2108,6 +1702,9 @@
                   },
                   "created_at": {
                     "description": "Creation timestamp of the object.",
+                    "examples": [
+                      "2026-01-01T00:00:00.000000Z"
+                    ],
                     "format": "date-time",
                     "title": "Created At",
                     "type": [
@@ -2125,6 +1722,9 @@
                   "ends_at": {
                     "anyOf": [
                       {
+                        "examples": [
+                          "2026-01-01T00:00:00.000000Z"
+                        ],
                         "format": "date-time",
                         "type": "string"
                       },
@@ -2156,6 +1756,18 @@
                     "description": "Maximum number of times the discount can be redeemed.",
                     "title": "Max Redemptions"
                   },
+                  "max_redemptions_per_customer": {
+                    "anyOf": [
+                      {
+                        "type": "integer"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ],
+                    "description": "Maximum number of times the discount can be redeemed by a single customer.",
+                    "title": "Max Redemptions Per Customer"
+                  },
                   "metadata": {
                     "additionalProperties": {
                       "anyOf": [
@@ -2181,6 +1793,9 @@
                   "modified_at": {
                     "anyOf": [
                       {
+                        "examples": [
+                          "2026-01-01T00:00:00.000000Z"
+                        ],
                         "format": "date-time",
                         "type": "string"
                       },
@@ -2222,6 +1837,9 @@
                   "starts_at": {
                     "anyOf": [
                       {
+                        "examples": [
+                          "2026-01-01T00:00:00.000000Z"
+                        ],
                         "format": "date-time",
                         "type": "string"
                       },
@@ -2253,6 +1871,7 @@
                   "starts_at",
                   "ends_at",
                   "max_redemptions",
+                  "max_redemptions_per_customer",
                   "redemptions_count",
                   "organization_id"
                 ],
@@ -2289,6 +1908,9 @@
                   },
                   "created_at": {
                     "description": "Creation timestamp of the object.",
+                    "examples": [
+                      "2026-01-01T00:00:00.000000Z"
+                    ],
                     "format": "date-time",
                     "title": "Created At",
                     "type": [
@@ -2313,6 +1935,9 @@
                   "ends_at": {
                     "anyOf": [
                       {
+                        "examples": [
+                          "2026-01-01T00:00:00.000000Z"
+                        ],
                         "format": "date-time",
                         "type": "string"
                       },
@@ -2344,6 +1969,18 @@
                     "description": "Maximum number of times the discount can be redeemed.",
                     "title": "Max Redemptions"
                   },
+                  "max_redemptions_per_customer": {
+                    "anyOf": [
+                      {
+                        "type": "integer"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ],
+                    "description": "Maximum number of times the discount can be redeemed by a single customer.",
+                    "title": "Max Redemptions Per Customer"
+                  },
                   "metadata": {
                     "additionalProperties": {
                       "anyOf": [
@@ -2369,6 +2006,9 @@
                   "modified_at": {
                     "anyOf": [
                       {
+                        "examples": [
+                          "2026-01-01T00:00:00.000000Z"
+                        ],
                         "format": "date-time",
                         "type": "string"
                       },
@@ -2410,6 +2050,9 @@
                   "starts_at": {
                     "anyOf": [
                       {
+                        "examples": [
+                          "2026-01-01T00:00:00.000000Z"
+                        ],
                         "format": "date-time",
                         "type": "string"
                       },
@@ -2442,6 +2085,7 @@
                   "starts_at",
                   "ends_at",
                   "max_redemptions",
+                  "max_redemptions_per_customer",
                   "redemptions_count",
                   "organization_id"
                 ],
@@ -2536,6 +2180,22 @@
                 "null"
               ]
             },
+            "end_timestamp": {
+              "anyOf": [
+                {
+                  "examples": [
+                    "2026-01-01T00:00:00.000000Z"
+                  ],
+                  "format": "date-time",
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "description": "End of the period covered by this line item, if any.",
+              "title": "End Timestamp"
+            },
             "id": {
               "description": "The ID of the object.",
               "format": "uuid4",
@@ -2556,6 +2216,9 @@
             "modified_at": {
               "anyOf": [
                 {
+                  "examples": [
+                    "2026-01-01T00:00:00.000000Z"
+                  ],
                   "format": "date-time",
                   "type": "string"
                 },
@@ -2587,6 +2250,22 @@
                 "null"
               ]
             },
+            "start_timestamp": {
+              "anyOf": [
+                {
+                  "examples": [
+                    "2026-01-01T00:00:00.000000Z"
+                  ],
+                  "format": "date-time",
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "description": "Start of the period covered by this line item, if any.",
+              "title": "Start Timestamp"
+            },
             "tax_amount": {
               "description": "Sales tax amount in cents.",
               "title": "Tax Amount",
@@ -2604,7 +2283,9 @@
             "amount",
             "tax_amount",
             "proration",
-            "product_price_id"
+            "product_price_id",
+            "start_timestamp",
+            "end_timestamp"
           ],
           "title": "OrderItemSchema",
           "type": [
@@ -2643,6 +2324,9 @@
       "modified_at": {
         "anyOf": [
           {
+            "examples": [
+              "2026-01-01T00:00:00.000000Z"
+            ],
             "format": "date-time",
             "type": "string"
           },
@@ -2664,6 +2348,9 @@
       "next_payment_attempt_at": {
         "anyOf": [
           {
+            "examples": [
+              "2026-01-01T00:00:00.000000Z"
+            ],
             "format": "date-time",
             "type": "string"
           },
@@ -2708,6 +2395,9 @@
             "properties": {
               "created_at": {
                 "description": "Creation timestamp of the object.",
+                "examples": [
+                  "2026-01-01T00:00:00.000000Z"
+                ],
                 "format": "date-time",
                 "title": "Created At",
                 "type": [
@@ -2801,6 +2491,9 @@
               "modified_at": {
                 "anyOf": [
                   {
+                    "examples": [
+                      "2026-01-01T00:00:00.000000Z"
+                    ],
                     "format": "date-time",
                     "type": "string"
                   },
@@ -3015,6 +2708,9 @@
               "canceled_at": {
                 "anyOf": [
                   {
+                    "examples": [
+                      "2026-01-01T00:00:00.000000Z"
+                    ],
                     "format": "date-time",
                     "type": "string"
                   },
@@ -3039,6 +2735,9 @@
               },
               "created_at": {
                 "description": "Creation timestamp of the object.",
+                "examples": [
+                  "2026-01-01T00:00:00.000000Z"
+                ],
                 "format": "date-time",
                 "title": "Created At",
                 "type": [
@@ -3060,6 +2759,9 @@
               "current_meter_period_end": {
                 "anyOf": [
                   {
+                    "examples": [
+                      "2026-01-01T00:00:00.000000Z"
+                    ],
                     "format": "date-time",
                     "type": "string"
                   },
@@ -3073,6 +2775,9 @@
               "current_meter_period_start": {
                 "anyOf": [
                   {
+                    "examples": [
+                      "2026-01-01T00:00:00.000000Z"
+                    ],
                     "format": "date-time",
                     "type": "string"
                   },
@@ -3085,6 +2790,9 @@
               },
               "current_period_end": {
                 "description": "The end timestamp of the current billing period.",
+                "examples": [
+                  "2026-01-01T00:00:00.000000Z"
+                ],
                 "format": "date-time",
                 "title": "Current Period End",
                 "type": [
@@ -3094,6 +2802,9 @@
               },
               "current_period_start": {
                 "description": "The start timestamp of the current billing period.",
+                "examples": [
+                  "2026-01-01T00:00:00.000000Z"
+                ],
                 "format": "date-time",
                 "title": "Current Period Start",
                 "type": [
@@ -3148,6 +2859,9 @@
               "ended_at": {
                 "anyOf": [
                   {
+                    "examples": [
+                      "2026-01-01T00:00:00.000000Z"
+                    ],
                     "format": "date-time",
                     "type": "string"
                   },
@@ -3161,6 +2875,9 @@
               "ends_at": {
                 "anyOf": [
                   {
+                    "examples": [
+                      "2026-01-01T00:00:00.000000Z"
+                    ],
                     "format": "date-time",
                     "type": "string"
                   },
@@ -3205,6 +2922,9 @@
               "modified_at": {
                 "anyOf": [
                   {
+                    "examples": [
+                      "2026-01-01T00:00:00.000000Z"
+                    ],
                     "format": "date-time",
                     "type": "string"
                   },
@@ -3218,6 +2938,9 @@
               "past_due_at": {
                 "anyOf": [
                   {
+                    "examples": [
+                      "2026-01-01T00:00:00.000000Z"
+                    ],
                     "format": "date-time",
                     "type": "string"
                   },
@@ -3239,6 +2962,9 @@
               "paused_at": {
                 "anyOf": [
                   {
+                    "examples": [
+                      "2026-01-01T00:00:00.000000Z"
+                    ],
                     "format": "date-time",
                     "type": "string"
                   },
@@ -3280,6 +3006,9 @@
               "resumes_at": {
                 "anyOf": [
                   {
+                    "examples": [
+                      "2026-01-01T00:00:00.000000Z"
+                    ],
                     "format": "date-time",
                     "type": "string"
                   },
@@ -3305,6 +3034,9 @@
               "started_at": {
                 "anyOf": [
                   {
+                    "examples": [
+                      "2026-01-01T00:00:00.000000Z"
+                    ],
                     "format": "date-time",
                     "type": "string"
                   },
@@ -3329,6 +3061,9 @@
               "trial_end": {
                 "anyOf": [
                   {
+                    "examples": [
+                      "2026-01-01T00:00:00.000000Z"
+                    ],
                     "format": "date-time",
                     "type": "string"
                   },
@@ -3342,6 +3077,9 @@
               "trial_start": {
                 "anyOf": [
                   {
+                    "examples": [
+                      "2026-01-01T00:00:00.000000Z"
+                    ],
                     "format": "date-time",
                     "type": "string"
                   },
@@ -3351,6 +3089,18 @@
                 ],
                 "description": "The start timestamp of the trial period, if any.",
                 "title": "Trial Start"
+              },
+              "units": {
+                "anyOf": [
+                  {
+                    "type": "integer"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "description": "The number of units for unit-based subscriptions. None for non-unit subscriptions.",
+                "title": "Units"
               }
             },
             "required": [
@@ -3381,6 +3131,7 @@
               "product_id",
               "discount_id",
               "checkout_id",
+              "units",
               "customer_cancellation_reason",
               "customer_cancellation_comment"
             ],
@@ -3430,6 +3181,18 @@
           "integer",
           "null"
         ]
+      },
+      "units": {
+        "anyOf": [
+          {
+            "type": "integer"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "description": "Number of units purchased (for unit-based pricing).",
+        "title": "Units"
       }
     },
     "required": [
@@ -3454,6 +3217,7 @@
       "invoice_number",
       "is_invoice_generated",
       "receipt_number",
+      "units",
       "customer_id",
       "product_id",
       "discount_id",
