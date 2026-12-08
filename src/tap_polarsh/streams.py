@@ -95,3 +95,99 @@ class Orders(_OrganizationStream):
     path = "/api/v1/orders"
 
     schema = StreamSchema(OPENAPI_SCHEMA, key="Order")
+
+
+class _BenefitsStream(_OrganizationStream):
+    """Base class for benefit streams, one per benefit type."""
+
+    path = "/api/v1/benefits"
+
+    benefit_type: str
+    """The value of the `type` filter, from the `BenefitType` enum."""
+
+    @override
+    def get_http_request(self, *, page: PageContext) -> HTTPRequest:
+        req = super().get_http_request(page=page)
+        req.params["type"] = self.benefit_type
+        return req
+
+
+class BenefitsCustom(_BenefitsStream):
+    """Custom benefits stream."""
+
+    name = "benefits_custom"
+    benefit_type = "custom"
+
+    schema = StreamSchema(OPENAPI_SCHEMA, key="BenefitCustom")
+
+
+class BenefitsDiscord(_BenefitsStream):
+    """Discord benefits stream."""
+
+    name = "benefits_discord"
+    benefit_type = "discord"
+
+    schema = StreamSchema(OPENAPI_SCHEMA, key="BenefitDiscord")
+
+
+class BenefitsGitHubRepository(_BenefitsStream):
+    """GitHub repository benefits stream."""
+
+    name = "benefits_github_repository"
+    benefit_type = "github_repository"
+
+    schema = StreamSchema(OPENAPI_SCHEMA, key="BenefitGitHubRepository")
+
+
+class BenefitsDownloadables(_BenefitsStream):
+    """Downloadables benefits stream."""
+
+    name = "benefits_downloadables"
+    benefit_type = "downloadables"
+
+    schema = StreamSchema(OPENAPI_SCHEMA, key="BenefitDownloadables")
+
+
+class BenefitsLicenseKeys(_BenefitsStream):
+    """License keys benefits stream."""
+
+    name = "benefits_license_keys"
+    benefit_type = "license_keys"
+
+    schema = StreamSchema(OPENAPI_SCHEMA, key="BenefitLicenseKeys")
+
+
+class BenefitsMeterCredit(_BenefitsStream):
+    """Meter credit benefits stream."""
+
+    name = "benefits_meter_credit"
+    benefit_type = "meter_credit"
+
+    schema = StreamSchema(OPENAPI_SCHEMA, key="BenefitMeterCredit")
+
+
+class BenefitsFeatureFlag(_BenefitsStream):
+    """Feature flag benefits stream."""
+
+    name = "benefits_feature_flag"
+    benefit_type = "feature_flag"
+
+    schema = StreamSchema(OPENAPI_SCHEMA, key="BenefitFeatureFlag")
+
+
+class BenefitsSlackSharedChannel(_BenefitsStream):
+    """Slack shared channel benefits stream."""
+
+    name = "benefits_slack_shared_channel"
+    benefit_type = "slack_shared_channel"
+
+    schema = StreamSchema(OPENAPI_SCHEMA, key="BenefitSlackSharedChannel")
+
+
+class BenefitGrants(_OrganizationStream):
+    """Benefit grants stream, across all benefits of an organization."""
+
+    name = "benefit_grants"
+    path = "/api/v1/benefit-grants"
+
+    schema = StreamSchema(OPENAPI_SCHEMA, key="BenefitGrant")

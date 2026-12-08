@@ -54,4 +54,13 @@ class TapPolar(Tap):
             streams.Products(tap=self),
             streams.Subscriptions(tap=self),
             streams.Orders(tap=self),
+            streams.BenefitsCustom(tap=self),
+            streams.BenefitsDiscord(tap=self),
+            streams.BenefitsGitHubRepository(tap=self),
+            streams.BenefitsDownloadables(tap=self),
+            streams.BenefitsLicenseKeys(tap=self),
+            streams.BenefitsMeterCredit(tap=self),
+            streams.BenefitsFeatureFlag(tap=self),
+            streams.BenefitsSlackSharedChannel(tap=self),
+            streams.BenefitGrants(tap=self),
         ]
