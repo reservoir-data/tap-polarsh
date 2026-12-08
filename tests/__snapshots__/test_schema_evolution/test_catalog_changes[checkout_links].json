@@ -141,6 +141,15 @@
     {
       "breadcrumb": [
         "properties",
+        "units"
+      ],
+      "metadata": {
+        "inclusion": "available"
+      }
+    },
+    {
+      "breadcrumb": [
+        "properties",
         "organization_id"
       ],
       "metadata": {
@@ -263,6 +272,9 @@
                   },
                   "created_at": {
                     "description": "Creation timestamp of the object.",
+                    "examples": [
+                      "2026-01-01T00:00:00.000000Z"
+                    ],
                     "format": "date-time",
                     "title": "Created At",
                     "type": [
@@ -291,6 +303,9 @@
                   "ends_at": {
                     "anyOf": [
                       {
+                        "examples": [
+                          "2026-01-01T00:00:00.000000Z"
+                        ],
                         "format": "date-time",
                         "type": "string"
                       },
@@ -322,6 +337,18 @@
                     "description": "Maximum number of times the discount can be redeemed.",
                     "title": "Max Redemptions"
                   },
+                  "max_redemptions_per_customer": {
+                    "anyOf": [
+                      {
+                        "type": "integer"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ],
+                    "description": "Maximum number of times the discount can be redeemed by a single customer.",
+                    "title": "Max Redemptions Per Customer"
+                  },
                   "metadata": {
                     "additionalProperties": {
                       "anyOf": [
@@ -347,6 +374,9 @@
                   "modified_at": {
                     "anyOf": [
                       {
+                        "examples": [
+                          "2026-01-01T00:00:00.000000Z"
+                        ],
                         "format": "date-time",
                         "type": "string"
                       },
@@ -388,6 +418,9 @@
                   "starts_at": {
                     "anyOf": [
                       {
+                        "examples": [
+                          "2026-01-01T00:00:00.000000Z"
+                        ],
                         "format": "date-time",
                         "type": "string"
                       },
@@ -421,6 +454,7 @@
                   "starts_at",
                   "ends_at",
                   "max_redemptions",
+                  "max_redemptions_per_customer",
                   "redemptions_count",
                   "organization_id"
                 ],
@@ -474,6 +508,9 @@
                   },
                   "created_at": {
                     "description": "Creation timestamp of the object.",
+                    "examples": [
+                      "2026-01-01T00:00:00.000000Z"
+                    ],
                     "format": "date-time",
                     "title": "Created At",
                     "type": [
@@ -509,6 +546,9 @@
                   "ends_at": {
                     "anyOf": [
                       {
+                        "examples": [
+                          "2026-01-01T00:00:00.000000Z"
+                        ],
                         "format": "date-time",
                         "type": "string"
                       },
@@ -540,6 +580,18 @@
                     "description": "Maximum number of times the discount can be redeemed.",
                     "title": "Max Redemptions"
                   },
+                  "max_redemptions_per_customer": {
+                    "anyOf": [
+                      {
+                        "type": "integer"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ],
+                    "description": "Maximum number of times the discount can be redeemed by a single customer.",
+                    "title": "Max Redemptions Per Customer"
+                  },
                   "metadata": {
                     "additionalProperties": {
                       "anyOf": [
@@ -565,6 +617,9 @@
                   "modified_at": {
                     "anyOf": [
                       {
+                        "examples": [
+                          "2026-01-01T00:00:00.000000Z"
+                        ],
                         "format": "date-time",
                         "type": "string"
                       },
@@ -606,6 +661,9 @@
                   "starts_at": {
                     "anyOf": [
                       {
+                        "examples": [
+                          "2026-01-01T00:00:00.000000Z"
+                        ],
                         "format": "date-time",
                         "type": "string"
                       },
@@ -640,6 +698,7 @@
                   "starts_at",
                   "ends_at",
                   "max_redemptions",
+                  "max_redemptions_per_customer",
                   "redemptions_count",
                   "organization_id"
                 ],
@@ -676,6 +735,9 @@
                   },
                   "created_at": {
                     "description": "Creation timestamp of the object.",
+                    "examples": [
+                      "2026-01-01T00:00:00.000000Z"
+                    ],
                     "format": "date-time",
                     "title": "Created At",
                     "type": [
@@ -693,6 +755,9 @@
                   "ends_at": {
                     "anyOf": [
                       {
+                        "examples": [
+                          "2026-01-01T00:00:00.000000Z"
+                        ],
                         "format": "date-time",
                         "type": "string"
                       },
@@ -724,6 +789,18 @@
                     "description": "Maximum number of times the discount can be redeemed.",
                     "title": "Max Redemptions"
                   },
+                  "max_redemptions_per_customer": {
+                    "anyOf": [
+                      {
+                        "type": "integer"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ],
+                    "description": "Maximum number of times the discount can be redeemed by a single customer.",
+                    "title": "Max Redemptions Per Customer"
+                  },
                   "metadata": {
                     "additionalProperties": {
                       "anyOf": [
@@ -749,6 +826,9 @@
                   "modified_at": {
                     "anyOf": [
                       {
+                        "examples": [
+                          "2026-01-01T00:00:00.000000Z"
+                        ],
                         "format": "date-time",
                         "type": "string"
                       },
@@ -790,6 +870,9 @@
                   "starts_at": {
                     "anyOf": [
                       {
+                        "examples": [
+                          "2026-01-01T00:00:00.000000Z"
+                        ],
                         "format": "date-time",
                         "type": "string"
                       },
@@ -821,6 +904,7 @@
                   "starts_at",
                   "ends_at",
                   "max_redemptions",
+                  "max_redemptions_per_customer",
                   "redemptions_count",
                   "organization_id"
                 ],
@@ -857,6 +941,9 @@
                   },
                   "created_at": {
                     "description": "Creation timestamp of the object.",
+                    "examples": [
+                      "2026-01-01T00:00:00.000000Z"
+                    ],
                     "format": "date-time",
                     "title": "Created At",
                     "type": [
@@ -881,6 +968,9 @@
                   "ends_at": {
                     "anyOf": [
                       {
+                        "examples": [
+                          "2026-01-01T00:00:00.000000Z"
+                        ],
                         "format": "date-time",
                         "type": "string"
                       },
@@ -912,6 +1002,18 @@
                     "description": "Maximum number of times the discount can be redeemed.",
                     "title": "Max Redemptions"
                   },
+                  "max_redemptions_per_customer": {
+                    "anyOf": [
+                      {
+                        "type": "integer"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ],
+                    "description": "Maximum number of times the discount can be redeemed by a single customer.",
+                    "title": "Max Redemptions Per Customer"
+                  },
                   "metadata": {
                     "additionalProperties": {
                       "anyOf": [
@@ -937,6 +1039,9 @@
                   "modified_at": {
                     "anyOf": [
                       {
+                        "examples": [
+                          "2026-01-01T00:00:00.000000Z"
+                        ],
                         "format": "date-time",
                         "type": "string"
                       },
@@ -978,6 +1083,9 @@
                   "starts_at": {
                     "anyOf": [
                       {
+                        "examples": [
+                          "2026-01-01T00:00:00.000000Z"
+                        ],
                         "format": "date-time",
                         "type": "string"
                       },
@@ -1010,6 +1118,7 @@
                   "starts_at",
                   "ends_at",
                   "max_redemptions",
+                  "max_redemptions_per_customer",
                   "redemptions_count",
                   "organization_id"
                 ],
@@ -1084,6 +1193,9 @@
       "modified_at": {
         "anyOf": [
           {
+            "examples": [
+              "2026-01-01T00:00:00.000000Z"
+            ],
             "format": "date-time",
             "type": "string"
           },
@@ -1118,106 +1230,890 @@
             "benefits": {
               "description": "List of benefits granted by the product.",
               "items": {
-                "properties": {
-                  "created_at": {
-                    "description": "Creation timestamp of the object.",
-                    "format": "date-time",
-                    "title": "Created At",
-                    "type": [
-                      "string",
-                      "null"
-                    ]
-                  },
-                  "deletable": {
-                    "description": "Whether the benefit is deletable.",
-                    "title": "Deletable",
-                    "type": [
-                      "boolean",
-                      "null"
-                    ]
-                  },
-                  "description": {
-                    "description": "The description of the benefit.",
-                    "title": "Description",
-                    "type": [
-                      "string",
-                      "null"
-                    ]
-                  },
-                  "id": {
-                    "description": "The ID of the benefit.",
-                    "format": "uuid4",
-                    "title": "Id",
-                    "type": [
-                      "string",
-                      "null"
-                    ]
-                  },
-                  "is_deleted": {
-                    "description": "Whether the benefit is deleted.",
-                    "title": "Is Deleted",
-                    "type": [
-                      "boolean",
-                      "null"
-                    ]
-                  },
-                  "modified_at": {
-                    "anyOf": [
-                      {
+                "oneOf": [
+                  {
+                    "properties": {
+                      "created_at": {
+                        "description": "Creation timestamp of the object.",
+                        "examples": [
+                          "2026-01-01T00:00:00.000000Z"
+                        ],
                         "format": "date-time",
-                        "type": "string"
+                        "title": "Created At",
+                        "type": [
+                          "string",
+                          "null"
+                        ]
                       },
-                      {
-                        "type": "null"
+                      "deletable": {
+                        "description": "Whether the benefit is deletable.",
+                        "title": "Deletable",
+                        "type": [
+                          "boolean",
+                          "null"
+                        ]
+                      },
+                      "description": {
+                        "description": "The description of the benefit.",
+                        "title": "Description",
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "id": {
+                        "description": "The ID of the benefit.",
+                        "format": "uuid4",
+                        "title": "Id",
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "is_deleted": {
+                        "description": "Whether the benefit is deleted.",
+                        "title": "Is Deleted",
+                        "type": [
+                          "boolean",
+                          "null"
+                        ]
+                      },
+                      "modified_at": {
+                        "anyOf": [
+                          {
+                            "examples": [
+                              "2026-01-01T00:00:00.000000Z"
+                            ],
+                            "format": "date-time",
+                            "type": "string"
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ],
+                        "description": "Last modification timestamp of the object.",
+                        "title": "Modified At"
+                      },
+                      "organization_id": {
+                        "description": "The ID of the organization owning the benefit.",
+                        "format": "uuid4",
+                        "title": "Organization Id",
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "selectable": {
+                        "description": "Whether the benefit is selectable when creating a product.",
+                        "title": "Selectable",
+                        "type": [
+                          "boolean",
+                          "null"
+                        ]
+                      },
+                      "type": {
+                        "const": "custom",
+                        "title": "Type",
+                        "type": [
+                          "string",
+                          "null"
+                        ]
                       }
+                    },
+                    "required": [
+                      "id",
+                      "created_at",
+                      "modified_at",
+                      "type",
+                      "description",
+                      "selectable",
+                      "deletable",
+                      "is_deleted",
+                      "organization_id"
                     ],
-                    "description": "Last modification timestamp of the object.",
-                    "title": "Modified At"
-                  },
-                  "organization_id": {
-                    "description": "The ID of the organization owning the benefit.",
-                    "format": "uuid4",
-                    "title": "Organization Id",
+                    "title": "BenefitCustomPublic",
                     "type": [
-                      "string",
+                      "object",
                       "null"
                     ]
                   },
-                  "selectable": {
-                    "description": "Whether the benefit is selectable when creating a product.",
-                    "title": "Selectable",
+                  {
+                    "properties": {
+                      "created_at": {
+                        "description": "Creation timestamp of the object.",
+                        "examples": [
+                          "2026-01-01T00:00:00.000000Z"
+                        ],
+                        "format": "date-time",
+                        "title": "Created At",
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "deletable": {
+                        "description": "Whether the benefit is deletable.",
+                        "title": "Deletable",
+                        "type": [
+                          "boolean",
+                          "null"
+                        ]
+                      },
+                      "description": {
+                        "description": "The description of the benefit.",
+                        "title": "Description",
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "id": {
+                        "description": "The ID of the benefit.",
+                        "format": "uuid4",
+                        "title": "Id",
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "is_deleted": {
+                        "description": "Whether the benefit is deleted.",
+                        "title": "Is Deleted",
+                        "type": [
+                          "boolean",
+                          "null"
+                        ]
+                      },
+                      "modified_at": {
+                        "anyOf": [
+                          {
+                            "examples": [
+                              "2026-01-01T00:00:00.000000Z"
+                            ],
+                            "format": "date-time",
+                            "type": "string"
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ],
+                        "description": "Last modification timestamp of the object.",
+                        "title": "Modified At"
+                      },
+                      "organization_id": {
+                        "description": "The ID of the organization owning the benefit.",
+                        "format": "uuid4",
+                        "title": "Organization Id",
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "selectable": {
+                        "description": "Whether the benefit is selectable when creating a product.",
+                        "title": "Selectable",
+                        "type": [
+                          "boolean",
+                          "null"
+                        ]
+                      },
+                      "type": {
+                        "const": "discord",
+                        "title": "Type",
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "created_at",
+                      "modified_at",
+                      "type",
+                      "description",
+                      "selectable",
+                      "deletable",
+                      "is_deleted",
+                      "organization_id"
+                    ],
+                    "title": "BenefitDiscordPublic",
                     "type": [
-                      "boolean",
+                      "object",
                       "null"
                     ]
                   },
-                  "type": {
-                    "description": "The type of the benefit.",
-                    "title": "BenefitType",
+                  {
+                    "properties": {
+                      "created_at": {
+                        "description": "Creation timestamp of the object.",
+                        "examples": [
+                          "2026-01-01T00:00:00.000000Z"
+                        ],
+                        "format": "date-time",
+                        "title": "Created At",
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "deletable": {
+                        "description": "Whether the benefit is deletable.",
+                        "title": "Deletable",
+                        "type": [
+                          "boolean",
+                          "null"
+                        ]
+                      },
+                      "description": {
+                        "description": "The description of the benefit.",
+                        "title": "Description",
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "id": {
+                        "description": "The ID of the benefit.",
+                        "format": "uuid4",
+                        "title": "Id",
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "is_deleted": {
+                        "description": "Whether the benefit is deleted.",
+                        "title": "Is Deleted",
+                        "type": [
+                          "boolean",
+                          "null"
+                        ]
+                      },
+                      "modified_at": {
+                        "anyOf": [
+                          {
+                            "examples": [
+                              "2026-01-01T00:00:00.000000Z"
+                            ],
+                            "format": "date-time",
+                            "type": "string"
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ],
+                        "description": "Last modification timestamp of the object.",
+                        "title": "Modified At"
+                      },
+                      "organization_id": {
+                        "description": "The ID of the organization owning the benefit.",
+                        "format": "uuid4",
+                        "title": "Organization Id",
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "selectable": {
+                        "description": "Whether the benefit is selectable when creating a product.",
+                        "title": "Selectable",
+                        "type": [
+                          "boolean",
+                          "null"
+                        ]
+                      },
+                      "type": {
+                        "const": "github_repository",
+                        "title": "Type",
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "created_at",
+                      "modified_at",
+                      "type",
+                      "description",
+                      "selectable",
+                      "deletable",
+                      "is_deleted",
+                      "organization_id"
+                    ],
+                    "title": "BenefitGitHubRepositoryPublic",
                     "type": [
-                      "string",
+                      "object",
+                      "null"
+                    ]
+                  },
+                  {
+                    "properties": {
+                      "created_at": {
+                        "description": "Creation timestamp of the object.",
+                        "examples": [
+                          "2026-01-01T00:00:00.000000Z"
+                        ],
+                        "format": "date-time",
+                        "title": "Created At",
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "deletable": {
+                        "description": "Whether the benefit is deletable.",
+                        "title": "Deletable",
+                        "type": [
+                          "boolean",
+                          "null"
+                        ]
+                      },
+                      "description": {
+                        "description": "The description of the benefit.",
+                        "title": "Description",
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "id": {
+                        "description": "The ID of the benefit.",
+                        "format": "uuid4",
+                        "title": "Id",
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "is_deleted": {
+                        "description": "Whether the benefit is deleted.",
+                        "title": "Is Deleted",
+                        "type": [
+                          "boolean",
+                          "null"
+                        ]
+                      },
+                      "modified_at": {
+                        "anyOf": [
+                          {
+                            "examples": [
+                              "2026-01-01T00:00:00.000000Z"
+                            ],
+                            "format": "date-time",
+                            "type": "string"
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ],
+                        "description": "Last modification timestamp of the object.",
+                        "title": "Modified At"
+                      },
+                      "organization_id": {
+                        "description": "The ID of the organization owning the benefit.",
+                        "format": "uuid4",
+                        "title": "Organization Id",
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "selectable": {
+                        "description": "Whether the benefit is selectable when creating a product.",
+                        "title": "Selectable",
+                        "type": [
+                          "boolean",
+                          "null"
+                        ]
+                      },
+                      "type": {
+                        "const": "downloadables",
+                        "title": "Type",
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "created_at",
+                      "modified_at",
+                      "type",
+                      "description",
+                      "selectable",
+                      "deletable",
+                      "is_deleted",
+                      "organization_id"
+                    ],
+                    "title": "BenefitDownloadablesPublic",
+                    "type": [
+                      "object",
+                      "null"
+                    ]
+                  },
+                  {
+                    "properties": {
+                      "created_at": {
+                        "description": "Creation timestamp of the object.",
+                        "examples": [
+                          "2026-01-01T00:00:00.000000Z"
+                        ],
+                        "format": "date-time",
+                        "title": "Created At",
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "deletable": {
+                        "description": "Whether the benefit is deletable.",
+                        "title": "Deletable",
+                        "type": [
+                          "boolean",
+                          "null"
+                        ]
+                      },
+                      "description": {
+                        "description": "The description of the benefit.",
+                        "title": "Description",
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "id": {
+                        "description": "The ID of the benefit.",
+                        "format": "uuid4",
+                        "title": "Id",
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "is_deleted": {
+                        "description": "Whether the benefit is deleted.",
+                        "title": "Is Deleted",
+                        "type": [
+                          "boolean",
+                          "null"
+                        ]
+                      },
+                      "modified_at": {
+                        "anyOf": [
+                          {
+                            "examples": [
+                              "2026-01-01T00:00:00.000000Z"
+                            ],
+                            "format": "date-time",
+                            "type": "string"
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ],
+                        "description": "Last modification timestamp of the object.",
+                        "title": "Modified At"
+                      },
+                      "organization_id": {
+                        "description": "The ID of the organization owning the benefit.",
+                        "format": "uuid4",
+                        "title": "Organization Id",
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "selectable": {
+                        "description": "Whether the benefit is selectable when creating a product.",
+                        "title": "Selectable",
+                        "type": [
+                          "boolean",
+                          "null"
+                        ]
+                      },
+                      "type": {
+                        "const": "license_keys",
+                        "title": "Type",
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "created_at",
+                      "modified_at",
+                      "type",
+                      "description",
+                      "selectable",
+                      "deletable",
+                      "is_deleted",
+                      "organization_id"
+                    ],
+                    "title": "BenefitLicenseKeysPublic",
+                    "type": [
+                      "object",
+                      "null"
+                    ]
+                  },
+                  {
+                    "properties": {
+                      "created_at": {
+                        "description": "Creation timestamp of the object.",
+                        "examples": [
+                          "2026-01-01T00:00:00.000000Z"
+                        ],
+                        "format": "date-time",
+                        "title": "Created At",
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "deletable": {
+                        "description": "Whether the benefit is deletable.",
+                        "title": "Deletable",
+                        "type": [
+                          "boolean",
+                          "null"
+                        ]
+                      },
+                      "description": {
+                        "description": "The description of the benefit.",
+                        "title": "Description",
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "id": {
+                        "description": "The ID of the benefit.",
+                        "format": "uuid4",
+                        "title": "Id",
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "is_deleted": {
+                        "description": "Whether the benefit is deleted.",
+                        "title": "Is Deleted",
+                        "type": [
+                          "boolean",
+                          "null"
+                        ]
+                      },
+                      "modified_at": {
+                        "anyOf": [
+                          {
+                            "examples": [
+                              "2026-01-01T00:00:00.000000Z"
+                            ],
+                            "format": "date-time",
+                            "type": "string"
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ],
+                        "description": "Last modification timestamp of the object.",
+                        "title": "Modified At"
+                      },
+                      "organization_id": {
+                        "description": "The ID of the organization owning the benefit.",
+                        "format": "uuid4",
+                        "title": "Organization Id",
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "selectable": {
+                        "description": "Whether the benefit is selectable when creating a product.",
+                        "title": "Selectable",
+                        "type": [
+                          "boolean",
+                          "null"
+                        ]
+                      },
+                      "type": {
+                        "const": "feature_flag",
+                        "title": "Type",
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "created_at",
+                      "modified_at",
+                      "type",
+                      "description",
+                      "selectable",
+                      "deletable",
+                      "is_deleted",
+                      "organization_id"
+                    ],
+                    "title": "BenefitFeatureFlagPublic",
+                    "type": [
+                      "object",
+                      "null"
+                    ]
+                  },
+                  {
+                    "properties": {
+                      "created_at": {
+                        "description": "Creation timestamp of the object.",
+                        "examples": [
+                          "2026-01-01T00:00:00.000000Z"
+                        ],
+                        "format": "date-time",
+                        "title": "Created At",
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "deletable": {
+                        "description": "Whether the benefit is deletable.",
+                        "title": "Deletable",
+                        "type": [
+                          "boolean",
+                          "null"
+                        ]
+                      },
+                      "description": {
+                        "description": "The description of the benefit.",
+                        "title": "Description",
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "id": {
+                        "description": "The ID of the benefit.",
+                        "format": "uuid4",
+                        "title": "Id",
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "is_deleted": {
+                        "description": "Whether the benefit is deleted.",
+                        "title": "Is Deleted",
+                        "type": [
+                          "boolean",
+                          "null"
+                        ]
+                      },
+                      "modified_at": {
+                        "anyOf": [
+                          {
+                            "examples": [
+                              "2026-01-01T00:00:00.000000Z"
+                            ],
+                            "format": "date-time",
+                            "type": "string"
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ],
+                        "description": "Last modification timestamp of the object.",
+                        "title": "Modified At"
+                      },
+                      "organization_id": {
+                        "description": "The ID of the organization owning the benefit.",
+                        "format": "uuid4",
+                        "title": "Organization Id",
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "selectable": {
+                        "description": "Whether the benefit is selectable when creating a product.",
+                        "title": "Selectable",
+                        "type": [
+                          "boolean",
+                          "null"
+                        ]
+                      },
+                      "type": {
+                        "const": "slack_shared_channel",
+                        "title": "Type",
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "created_at",
+                      "modified_at",
+                      "type",
+                      "description",
+                      "selectable",
+                      "deletable",
+                      "is_deleted",
+                      "organization_id"
+                    ],
+                    "title": "BenefitSlackSharedChannelPublic",
+                    "type": [
+                      "object",
+                      "null"
+                    ]
+                  },
+                  {
+                    "description": "A benefit of type `meter_credit`.\n\nGrants a number of units on a specific meter.",
+                    "properties": {
+                      "created_at": {
+                        "description": "Creation timestamp of the object.",
+                        "examples": [
+                          "2026-01-01T00:00:00.000000Z"
+                        ],
+                        "format": "date-time",
+                        "title": "Created At",
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "deletable": {
+                        "description": "Whether the benefit is deletable.",
+                        "title": "Deletable",
+                        "type": [
+                          "boolean",
+                          "null"
+                        ]
+                      },
+                      "description": {
+                        "description": "The description of the benefit.",
+                        "title": "Description",
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "id": {
+                        "description": "The ID of the benefit.",
+                        "format": "uuid4",
+                        "title": "Id",
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "is_deleted": {
+                        "description": "Whether the benefit is deleted.",
+                        "title": "Is Deleted",
+                        "type": [
+                          "boolean",
+                          "null"
+                        ]
+                      },
+                      "modified_at": {
+                        "anyOf": [
+                          {
+                            "examples": [
+                              "2026-01-01T00:00:00.000000Z"
+                            ],
+                            "format": "date-time",
+                            "type": "string"
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ],
+                        "description": "Last modification timestamp of the object.",
+                        "title": "Modified At"
+                      },
+                      "organization_id": {
+                        "description": "The ID of the organization owning the benefit.",
+                        "format": "uuid4",
+                        "title": "Organization Id",
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "properties": {
+                        "description": "Properties for a benefit of type `meter_credit`.",
+                        "properties": {
+                          "meter_id": {
+                            "format": "uuid4",
+                            "title": "Meter Id",
+                            "type": [
+                              "string",
+                              "null"
+                            ]
+                          },
+                          "units": {
+                            "title": "Units",
+                            "type": [
+                              "integer",
+                              "null"
+                            ]
+                          }
+                        },
+                        "required": [
+                          "units",
+                          "meter_id"
+                        ],
+                        "title": "BenefitMeterCreditPublicProperties",
+                        "type": [
+                          "object",
+                          "null"
+                        ]
+                      },
+                      "selectable": {
+                        "description": "Whether the benefit is selectable when creating a product.",
+                        "title": "Selectable",
+                        "type": [
+                          "boolean",
+                          "null"
+                        ]
+                      },
+                      "type": {
+                        "const": "meter_credit",
+                        "title": "Type",
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "created_at",
+                      "modified_at",
+                      "type",
+                      "description",
+                      "selectable",
+                      "deletable",
+                      "is_deleted",
+                      "organization_id",
+                      "properties"
+                    ],
+                    "title": "BenefitMeterCreditPublic",
+                    "type": [
+                      "object",
                       "null"
                     ]
                   }
-                },
-                "required": [
-                  "id",
-                  "created_at",
-                  "modified_at",
-                  "type",
-                  "description",
-                  "selectable",
-                  "deletable",
-                  "is_deleted",
-                  "organization_id"
                 ],
-                "title": "BenefitPublic",
-                "type": [
-                  "object",
-                  "null"
-                ]
+                "title": "BenefitPublic"
               },
-              "title": "BenefitPublic",
+              "title": "Benefits",
               "type": [
                 "array",
                 "null"
@@ -1334,6 +2230,9 @@
                   "last_modified_at": {
                     "anyOf": [
                       {
+                        "examples": [
+                          "2026-01-01T00:00:00.000000Z"
+                        ],
                         "format": "date-time",
                         "type": "string"
                       },
@@ -1503,6 +2402,9 @@
             "modified_at": {
               "anyOf": [
                 {
+                  "examples": [
+                    "2026-01-01T00:00:00.000000Z"
+                  ],
                   "format": "date-time",
                   "type": "string"
                 },
@@ -1556,6 +2458,9 @@
                           },
                           "created_at": {
                             "description": "Creation timestamp of the object.",
+                            "examples": [
+                              "2026-01-01T00:00:00.000000Z"
+                            ],
                             "format": "date-time",
                             "title": "Created At",
                             "type": [
@@ -1592,6 +2497,9 @@
                           "modified_at": {
                             "anyOf": [
                               {
+                                "examples": [
+                                  "2026-01-01T00:00:00.000000Z"
+                                ],
                                 "format": "date-time",
                                 "type": "string"
                               },
@@ -1699,6 +2607,9 @@
                           },
                           "created_at": {
                             "description": "Creation timestamp of the object.",
+                            "examples": [
+                              "2026-01-01T00:00:00.000000Z"
+                            ],
                             "format": "date-time",
                             "title": "Created At",
                             "type": [
@@ -1755,6 +2666,9 @@
                           "modified_at": {
                             "anyOf": [
                               {
+                                "examples": [
+                                  "2026-01-01T00:00:00.000000Z"
+                                ],
                                 "format": "date-time",
                                 "type": "string"
                               },
@@ -1862,8 +2776,10 @@
                       "mapping": {
                         "custom": "#/components/schemas/ProductPriceCustom",
                         "fixed": "#/components/schemas/ProductPriceFixed",
+                        "metered_tiers": "#/components/schemas/ProductPriceMeteredTiers",
                         "metered_unit": "#/components/schemas/ProductPriceMeteredUnit",
-                        "seat_based": "#/components/schemas/ProductPriceSeatBased"
+                        "seat_based": "#/components/schemas/ProductPriceSeatBased",
+                        "unit_based": "#/components/schemas/ProductPriceUnitBased"
                       },
                       "propertyName": "amount_type"
                     },
@@ -1881,6 +2797,9 @@
                           },
                           "created_at": {
                             "description": "Creation timestamp of the object.",
+                            "examples": [
+                              "2026-01-01T00:00:00.000000Z"
+                            ],
                             "format": "date-time",
                             "title": "Created At",
                             "type": [
@@ -1908,6 +2827,9 @@
                           "modified_at": {
                             "anyOf": [
                               {
+                                "examples": [
+                                  "2026-01-01T00:00:00.000000Z"
+                                ],
                                 "format": "date-time",
                                 "type": "string"
                               },
@@ -1995,6 +2917,9 @@
                           },
                           "created_at": {
                             "description": "Creation timestamp of the object.",
+                            "examples": [
+                              "2026-01-01T00:00:00.000000Z"
+                            ],
                             "format": "date-time",
                             "title": "Created At",
                             "type": [
@@ -2042,6 +2967,9 @@
                           "modified_at": {
                             "anyOf": [
                               {
+                                "examples": [
+                                  "2026-01-01T00:00:00.000000Z"
+                                ],
                                 "format": "date-time",
                                 "type": "string"
                               },
@@ -2135,6 +3063,9 @@
                           },
                           "created_at": {
                             "description": "Creation timestamp of the object.",
+                            "examples": [
+                              "2026-01-01T00:00:00.000000Z"
+                            ],
                             "format": "date-time",
                             "title": "Created At",
                             "type": [
@@ -2162,6 +3093,9 @@
                           "modified_at": {
                             "anyOf": [
                               {
+                                "examples": [
+                                  "2026-01-01T00:00:00.000000Z"
+                                ],
                                 "format": "date-time",
                                 "type": "string"
                               },
@@ -2252,6 +3186,7 @@
                                     },
                                     "price_per_seat": {
                                       "description": "Price per seat in cents for this tier",
+                                      "maximum": 9.223372036854776e+18,
                                       "minimum": 0.0,
                                       "title": "Price Per Seat",
                                       "type": [
@@ -2329,6 +3264,237 @@
                         ]
                       },
                       {
+                        "description": "A unit-based price for a product: the buyer picks a quantity of units,\npays for it up-front. On subscriptions, quantity changes are prorated.",
+                        "properties": {
+                          "amount_type": {
+                            "const": "unit_based",
+                            "title": "Amount Type",
+                            "type": [
+                              "string",
+                              "null"
+                            ]
+                          },
+                          "created_at": {
+                            "description": "Creation timestamp of the object.",
+                            "examples": [
+                              "2026-01-01T00:00:00.000000Z"
+                            ],
+                            "format": "date-time",
+                            "title": "Created At",
+                            "type": [
+                              "string",
+                              "null"
+                            ]
+                          },
+                          "id": {
+                            "description": "The ID of the price.",
+                            "format": "uuid4",
+                            "title": "Id",
+                            "type": [
+                              "string",
+                              "null"
+                            ]
+                          },
+                          "is_archived": {
+                            "description": "Whether the price is archived and no longer available.",
+                            "title": "Is Archived",
+                            "type": [
+                              "boolean",
+                              "null"
+                            ]
+                          },
+                          "maximum_units": {
+                            "anyOf": [
+                              {
+                                "type": "integer"
+                              },
+                              {
+                                "type": "null"
+                              }
+                            ],
+                            "description": "The maximum purchasable quantity, from the last tier's bound. `null` for unlimited.",
+                            "readOnly": true,
+                            "title": "Maximum Units"
+                          },
+                          "minimum_units": {
+                            "anyOf": [
+                              {
+                                "type": "integer"
+                              },
+                              {
+                                "type": "null"
+                              }
+                            ],
+                            "description": "The minimum purchasable quantity (inclusive).",
+                            "title": "Minimum Units"
+                          },
+                          "modified_at": {
+                            "anyOf": [
+                              {
+                                "examples": [
+                                  "2026-01-01T00:00:00.000000Z"
+                                ],
+                                "format": "date-time",
+                                "type": "string"
+                              },
+                              {
+                                "type": "null"
+                              }
+                            ],
+                            "description": "Last modification timestamp of the object.",
+                            "title": "Modified At"
+                          },
+                          "price_currency": {
+                            "description": "The currency in which the customer will be charged.",
+                            "title": "Price Currency",
+                            "type": [
+                              "string",
+                              "null"
+                            ]
+                          },
+                          "product_id": {
+                            "description": "The ID of the product owning the price.",
+                            "format": "uuid4",
+                            "title": "Product Id",
+                            "type": [
+                              "string",
+                              "null"
+                            ]
+                          },
+                          "source": {
+                            "description": "The source of the price . `catalog` is a predefined price, while `ad_hoc` is a price created dynamically on a Checkout session.",
+                            "title": "ProductPriceSource",
+                            "type": [
+                              "string",
+                              "null"
+                            ]
+                          },
+                          "tax_behavior": {
+                            "anyOf": [
+                              {
+                                "title": "TaxBehaviorOption",
+                                "type": "string"
+                              },
+                              {
+                                "type": "null"
+                              }
+                            ],
+                            "description": "The tax behavior of the price. If null, it defaults to the organization's default tax behavior."
+                          },
+                          "tiers": {
+                            "description": "The structure of the shared tiers JSONB column, used by every tiered\nprice type. Purchasable quantity bounds live in the `minimum_units` and\n`maximum_units` columns, not here.",
+                            "properties": {
+                              "tiers": {
+                                "items": {
+                                  "description": "A per-unit rate up to and including `bound`.\n\nEach tier starts where the previous one ended. The first starts at\nzero. `bound` is None on the last tier if it's unbounded. Rates are\nin cents and may be fractional.\n\nRates carry no precision bound: this schema reads stored rows, and a\nbound tightened later would stop them loading. `TierInput` holds the\nrules new rates must meet.",
+                                  "properties": {
+                                    "bound": {
+                                      "anyOf": [
+                                        {
+                                          "exclusiveMinimum": 0.0,
+                                          "type": "integer"
+                                        },
+                                        {
+                                          "type": "null"
+                                        }
+                                      ],
+                                      "title": "Bound"
+                                    },
+                                    "unit_amount": {
+                                      "title": "Unit Amount",
+                                      "type": [
+                                        "string",
+                                        "null"
+                                      ]
+                                    }
+                                  },
+                                  "required": [
+                                    "unit_amount"
+                                  ],
+                                  "title": "Tier",
+                                  "type": [
+                                    "object",
+                                    "null"
+                                  ]
+                                },
+                                "minItems": 1,
+                                "title": "Tiers",
+                                "type": [
+                                  "array",
+                                  "null"
+                                ]
+                              },
+                              "type": {
+                                "title": "TierType",
+                                "type": [
+                                  "string",
+                                  "null"
+                                ]
+                              }
+                            },
+                            "required": [
+                              "type",
+                              "tiers"
+                            ],
+                            "title": "Tiers",
+                            "type": [
+                              "object",
+                              "null"
+                            ]
+                          },
+                          "unit_label": {
+                            "anyOf": [
+                              {
+                                "additionalProperties": {
+                                  "additionalProperties": {
+                                    "type": "string"
+                                  },
+                                  "type": "object"
+                                },
+                                "examples": [
+                                  {
+                                    "en": {
+                                      "=1": "seat",
+                                      "other": "seats"
+                                    }
+                                  }
+                                ],
+                                "minLength": 1,
+                                "type": [
+                                  "object",
+                                  "null"
+                                ]
+                              },
+                              {
+                                "type": "null"
+                              }
+                            ],
+                            "description": "Per-locale unit nouns shown at checkout and on invoices. `null` defaults to \"unit\"/\"units\".",
+                            "title": "Unit Label"
+                          }
+                        },
+                        "required": [
+                          "created_at",
+                          "modified_at",
+                          "id",
+                          "source",
+                          "amount_type",
+                          "price_currency",
+                          "tax_behavior",
+                          "is_archived",
+                          "product_id",
+                          "tiers",
+                          "minimum_units",
+                          "unit_label",
+                          "maximum_units"
+                        ],
+                        "title": "ProductPriceUnitBased",
+                        "type": [
+                          "object",
+                          "null"
+                        ]
+                      },
+                      {
                         "description": "A metered, usage-based, price for a product, with a fixed unit price.",
                         "properties": {
                           "amount_type": {
@@ -2353,6 +3519,9 @@
                           },
                           "created_at": {
                             "description": "Creation timestamp of the object.",
+                            "examples": [
+                              "2026-01-01T00:00:00.000000Z"
+                            ],
                             "format": "date-time",
                             "title": "Created At",
                             "type": [
@@ -2455,6 +3624,9 @@
                           "modified_at": {
                             "anyOf": [
                               {
+                                "examples": [
+                                  "2026-01-01T00:00:00.000000Z"
+                                ],
                                 "format": "date-time",
                                 "type": "string"
                               },
@@ -2521,12 +3693,275 @@
                           "tax_behavior",
                           "is_archived",
                           "product_id",
-                          "unit_amount",
                           "cap_amount",
                           "meter_id",
-                          "meter"
+                          "meter",
+                          "unit_amount"
                         ],
                         "title": "ProductPriceMeteredUnit",
+                        "type": [
+                          "object",
+                          "null"
+                        ]
+                      },
+                      {
+                        "description": "A metered, usage-based, price for a product, billed from tiers.",
+                        "properties": {
+                          "amount_type": {
+                            "const": "metered_tiers",
+                            "title": "Amount Type",
+                            "type": [
+                              "string",
+                              "null"
+                            ]
+                          },
+                          "cap_amount": {
+                            "anyOf": [
+                              {
+                                "type": "integer"
+                              },
+                              {
+                                "type": "null"
+                              }
+                            ],
+                            "description": "The maximum amount in cents that can be charged, regardless of the number of units consumed.",
+                            "title": "Cap Amount"
+                          },
+                          "created_at": {
+                            "description": "Creation timestamp of the object.",
+                            "examples": [
+                              "2026-01-01T00:00:00.000000Z"
+                            ],
+                            "format": "date-time",
+                            "title": "Created At",
+                            "type": [
+                              "string",
+                              "null"
+                            ]
+                          },
+                          "id": {
+                            "description": "The ID of the price.",
+                            "format": "uuid4",
+                            "title": "Id",
+                            "type": [
+                              "string",
+                              "null"
+                            ]
+                          },
+                          "is_archived": {
+                            "description": "Whether the price is archived and no longer available.",
+                            "title": "Is Archived",
+                            "type": [
+                              "boolean",
+                              "null"
+                            ]
+                          },
+                          "meter": {
+                            "description": "A meter associated to a metered price.",
+                            "properties": {
+                              "custom_label": {
+                                "anyOf": [
+                                  {
+                                    "type": "string"
+                                  },
+                                  {
+                                    "type": "null"
+                                  }
+                                ],
+                                "description": "The label for the custom unit.",
+                                "title": "Custom Label"
+                              },
+                              "custom_multiplier": {
+                                "anyOf": [
+                                  {
+                                    "type": "integer"
+                                  },
+                                  {
+                                    "type": "null"
+                                  }
+                                ],
+                                "description": "The multiplier to convert from base unit to display scale.",
+                                "title": "Custom Multiplier"
+                              },
+                              "id": {
+                                "description": "The ID of the object.",
+                                "format": "uuid4",
+                                "title": "Id",
+                                "type": [
+                                  "string",
+                                  "null"
+                                ]
+                              },
+                              "name": {
+                                "description": "The name of the meter.",
+                                "title": "Name",
+                                "type": [
+                                  "string",
+                                  "null"
+                                ]
+                              },
+                              "unit": {
+                                "description": "The unit of the meter.",
+                                "title": "MeterUnit",
+                                "type": [
+                                  "string",
+                                  "null"
+                                ]
+                              }
+                            },
+                            "required": [
+                              "id",
+                              "name",
+                              "unit",
+                              "custom_label",
+                              "custom_multiplier"
+                            ],
+                            "title": "ProductPriceMeter",
+                            "type": [
+                              "object",
+                              "null"
+                            ]
+                          },
+                          "meter_id": {
+                            "description": "The ID of the meter associated to the price.",
+                            "format": "uuid4",
+                            "title": "Meter Id",
+                            "type": [
+                              "string",
+                              "null"
+                            ]
+                          },
+                          "modified_at": {
+                            "anyOf": [
+                              {
+                                "examples": [
+                                  "2026-01-01T00:00:00.000000Z"
+                                ],
+                                "format": "date-time",
+                                "type": "string"
+                              },
+                              {
+                                "type": "null"
+                              }
+                            ],
+                            "description": "Last modification timestamp of the object.",
+                            "title": "Modified At"
+                          },
+                          "price_currency": {
+                            "description": "The currency in which the customer will be charged.",
+                            "title": "Price Currency",
+                            "type": [
+                              "string",
+                              "null"
+                            ]
+                          },
+                          "product_id": {
+                            "description": "The ID of the product owning the price.",
+                            "format": "uuid4",
+                            "title": "Product Id",
+                            "type": [
+                              "string",
+                              "null"
+                            ]
+                          },
+                          "source": {
+                            "description": "The source of the price . `catalog` is a predefined price, while `ad_hoc` is a price created dynamically on a Checkout session.",
+                            "title": "ProductPriceSource",
+                            "type": [
+                              "string",
+                              "null"
+                            ]
+                          },
+                          "tax_behavior": {
+                            "anyOf": [
+                              {
+                                "title": "TaxBehaviorOption",
+                                "type": "string"
+                              },
+                              {
+                                "type": "null"
+                              }
+                            ],
+                            "description": "The tax behavior of the price. If null, it defaults to the organization's default tax behavior."
+                          },
+                          "tiers": {
+                            "description": "The structure of the shared tiers JSONB column, used by every tiered\nprice type. Purchasable quantity bounds live in the `minimum_units` and\n`maximum_units` columns, not here.",
+                            "properties": {
+                              "tiers": {
+                                "items": {
+                                  "description": "A per-unit rate up to and including `bound`.\n\nEach tier starts where the previous one ended. The first starts at\nzero. `bound` is None on the last tier if it's unbounded. Rates are\nin cents and may be fractional.\n\nRates carry no precision bound: this schema reads stored rows, and a\nbound tightened later would stop them loading. `TierInput` holds the\nrules new rates must meet.",
+                                  "properties": {
+                                    "bound": {
+                                      "anyOf": [
+                                        {
+                                          "exclusiveMinimum": 0.0,
+                                          "type": "integer"
+                                        },
+                                        {
+                                          "type": "null"
+                                        }
+                                      ],
+                                      "title": "Bound"
+                                    },
+                                    "unit_amount": {
+                                      "title": "Unit Amount",
+                                      "type": [
+                                        "string",
+                                        "null"
+                                      ]
+                                    }
+                                  },
+                                  "required": [
+                                    "unit_amount"
+                                  ],
+                                  "title": "Tier",
+                                  "type": [
+                                    "object",
+                                    "null"
+                                  ]
+                                },
+                                "minItems": 1,
+                                "title": "Tiers",
+                                "type": [
+                                  "array",
+                                  "null"
+                                ]
+                              },
+                              "type": {
+                                "title": "TierType",
+                                "type": [
+                                  "string",
+                                  "null"
+                                ]
+                              }
+                            },
+                            "required": [
+                              "type",
+                              "tiers"
+                            ],
+                            "title": "Tiers",
+                            "type": [
+                              "object",
+                              "null"
+                            ]
+                          }
+                        },
+                        "required": [
+                          "created_at",
+                          "modified_at",
+                          "id",
+                          "source",
+                          "amount_type",
+                          "price_currency",
+                          "tax_behavior",
+                          "is_archived",
+                          "product_id",
+                          "cap_amount",
+                          "meter_id",
+                          "meter",
+                          "tiers"
+                        ],
+                        "title": "ProductPriceMeteredTiers",
                         "type": [
                           "object",
                           "null"
@@ -2700,6 +4135,18 @@
         "description": "The number of interval units for the trial period.",
         "title": "Trial Interval Count"
       },
+      "units": {
+        "anyOf": [
+          {
+            "type": "integer"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "description": "Preconfigured number of units for unit-based pricing. When set, checkout sessions created from this link are locked to this number of units and the customer won't be able to change it. All products on the link must use unit-based pricing and allow this number of units. If the products no longer accommodate this value when the link is opened, it'll be ignored.",
+        "title": "Units"
+      },
       "url": {
         "title": "Url",
         "type": [
@@ -2724,6 +4171,7 @@
       "require_billing_address",
       "discount_id",
       "seats",
+      "units",
       "organization_id",
       "products",
       "discount",
