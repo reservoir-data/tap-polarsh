@@ -21,6 +21,16 @@ TestTapPolar = get_tap_test_class(
         ignore_no_records_for_streams=[
             "orders",
             "subscriptions",
+            # Benefits
+            "benefits_custom",
+            "benefits_discord",
+            "benefits_github_repository",
+            "benefits_downloadables",
+            "benefits_license_keys",
+            "benefits_meter_credit",
+            "benefits_feature_flag",
+            "benefits_slack_shared_channel",
+            "benefit_grants",
         ],
     ),
 )
