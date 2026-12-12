@@ -63153,7 +63153,8 @@
             },
             "type": "array",
             "title": "Socials",
-            "description": "Links to social profiles."
+            "description": "Links to social profiles.",
+            "deprecated": true
           },
           "status": {
             "$ref": "#/components/schemas/OrganizationStatus",
@@ -63947,7 +63948,8 @@
               }
             ],
             "title": "Socials",
-            "description": "Link to social profiles."
+            "description": "Link to social profiles.",
+            "deprecated": true
           },
           "details": {
             "anyOf": [
@@ -64914,7 +64916,8 @@
               }
             ],
             "title": "Socials",
-            "description": "Links to social profiles."
+            "description": "Links to social profiles.",
+            "deprecated": true
           },
           "details": {
             "anyOf": [
