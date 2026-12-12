@@ -1305,6 +1305,7 @@
         ]
       },
       "socials": {
+        "deprecated": true,
         "description": "Links to social profiles.",
         "items": {
           "properties": {
